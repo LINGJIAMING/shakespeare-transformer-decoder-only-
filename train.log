@@ -1,0 +1,1028 @@
+nohup: ignoring input
+2026-03-16 00:14:44,765 - INFO - 开始 Shakespeare Transformer 训练
+2026-03-16 00:14:44,767 - INFO - 准备数据集...
+2026-03-16 00:14:44,888 - INFO - Dataset created: 1003598 samples, vocab_size: 65
+2026-03-16 00:14:44,894 - INFO - Dataset created: 55514 samples, vocab_size: 65
+2026-03-16 00:14:44,900 - INFO - Dataset created: 55514 samples, vocab_size: 65
+2026-03-16 00:14:44,900 - INFO - 创建模型...
+模型参数量: 18,981,953
+2026-03-16 00:14:46,152 - INFO - 开始训练...
+2026-03-16 00:14:46,700 - INFO - Epoch 1 | Batch 0/15682 | Loss: 4.2343 | LR: 1.20e-05 | Time: 0.504s
+2026-03-16 00:14:56,285 - INFO - Epoch 1 | Batch 100/15682 | Loss: 2.7905 | LR: 1.20e-05 | Time: 0.095s
+2026-03-16 00:15:05,880 - INFO - Epoch 1 | Batch 200/15682 | Loss: 2.5617 | LR: 1.20e-05 | Time: 0.095s
+2026-03-16 00:15:15,502 - INFO - Epoch 1 | Batch 300/15682 | Loss: 2.4595 | LR: 1.20e-05 | Time: 0.096s
+2026-03-16 00:15:25,128 - INFO - Epoch 1 | Batch 400/15682 | Loss: 2.4065 | LR: 1.21e-05 | Time: 0.095s
+2026-03-16 00:16:01,539 - INFO - Validation Loss: 2.3189
+2026-03-16 00:16:02,640 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:16:02,741 - INFO - Epoch 1 | Batch 500/15682 | Loss: 2.3522 | LR: 1.21e-05 | Time: 0.097s
+2026-03-16 00:16:12,363 - INFO - Epoch 1 | Batch 600/15682 | Loss: 2.2901 | LR: 1.21e-05 | Time: 0.095s
+2026-03-16 00:16:21,990 - INFO - Epoch 1 | Batch 700/15682 | Loss: 2.2114 | LR: 1.22e-05 | Time: 0.095s
+2026-03-16 00:16:31,624 - INFO - Epoch 1 | Batch 800/15682 | Loss: 2.0978 | LR: 1.22e-05 | Time: 0.095s
+2026-03-16 00:16:41,251 - INFO - Epoch 1 | Batch 900/15682 | Loss: 1.9113 | LR: 1.23e-05 | Time: 0.095s
+2026-03-16 00:17:17,654 - INFO - Validation Loss: 1.4316
+2026-03-16 00:17:18,565 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:17:18,666 - INFO - Epoch 1 | Batch 1000/15682 | Loss: 1.5851 | LR: 1.23e-05 | Time: 0.097s
+2026-03-16 00:17:28,297 - INFO - Epoch 1 | Batch 1100/15682 | Loss: 1.2189 | LR: 1.24e-05 | Time: 0.095s
+2026-03-16 00:17:37,922 - INFO - Epoch 1 | Batch 1200/15682 | Loss: 0.9179 | LR: 1.25e-05 | Time: 0.096s
+2026-03-16 00:17:47,542 - INFO - Epoch 1 | Batch 1300/15682 | Loss: 0.6401 | LR: 1.25e-05 | Time: 0.096s
+2026-03-16 00:17:57,169 - INFO - Epoch 1 | Batch 1400/15682 | Loss: 0.4572 | LR: 1.26e-05 | Time: 0.096s
+2026-03-16 00:18:33,562 - INFO - Validation Loss: 0.1872
+2026-03-16 00:18:34,474 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:18:34,576 - INFO - Epoch 1 | Batch 1500/15682 | Loss: 0.3446 | LR: 1.27e-05 | Time: 0.097s
+2026-03-16 00:18:44,215 - INFO - Epoch 1 | Batch 1600/15682 | Loss: 0.2331 | LR: 1.28e-05 | Time: 0.095s
+2026-03-16 00:18:53,853 - INFO - Epoch 1 | Batch 1700/15682 | Loss: 0.1732 | LR: 1.29e-05 | Time: 0.096s
+2026-03-16 00:19:03,500 - INFO - Epoch 1 | Batch 1800/15682 | Loss: 0.1199 | LR: 1.30e-05 | Time: 0.096s
+2026-03-16 00:19:13,139 - INFO - Epoch 1 | Batch 1900/15682 | Loss: 0.0814 | LR: 1.32e-05 | Time: 0.096s
+2026-03-16 00:19:49,561 - INFO - Validation Loss: 0.0237
+2026-03-16 00:19:50,456 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:19:50,557 - INFO - Epoch 1 | Batch 2000/15682 | Loss: 0.0658 | LR: 1.33e-05 | Time: 0.097s
+2026-03-16 00:20:00,184 - INFO - Epoch 1 | Batch 2100/15682 | Loss: 0.0488 | LR: 1.34e-05 | Time: 0.095s
+2026-03-16 00:20:09,816 - INFO - Epoch 1 | Batch 2200/15682 | Loss: 0.0359 | LR: 1.36e-05 | Time: 0.096s
+2026-03-16 00:20:19,453 - INFO - Epoch 1 | Batch 2300/15682 | Loss: 0.0333 | LR: 1.37e-05 | Time: 0.096s
+2026-03-16 00:20:29,085 - INFO - Epoch 1 | Batch 2400/15682 | Loss: 0.0305 | LR: 1.38e-05 | Time: 0.095s
+2026-03-16 00:21:05,500 - INFO - Validation Loss: 0.0126
+2026-03-16 00:21:06,406 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:21:06,507 - INFO - Epoch 1 | Batch 2500/15682 | Loss: 0.0225 | LR: 1.40e-05 | Time: 0.097s
+2026-03-16 00:21:16,145 - INFO - Epoch 1 | Batch 2600/15682 | Loss: 0.0208 | LR: 1.42e-05 | Time: 0.096s
+2026-03-16 00:21:25,783 - INFO - Epoch 1 | Batch 2700/15682 | Loss: 0.0193 | LR: 1.43e-05 | Time: 0.096s
+2026-03-16 00:21:35,428 - INFO - Epoch 1 | Batch 2800/15682 | Loss: 0.0208 | LR: 1.45e-05 | Time: 0.096s
+2026-03-16 00:21:45,066 - INFO - Epoch 1 | Batch 2900/15682 | Loss: 0.0192 | LR: 1.47e-05 | Time: 0.095s
+2026-03-16 00:22:21,482 - INFO - Validation Loss: 0.0108
+2026-03-16 00:22:22,363 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:22:22,465 - INFO - Epoch 1 | Batch 3000/15682 | Loss: 0.0170 | LR: 1.49e-05 | Time: 0.097s
+2026-03-16 00:22:32,102 - INFO - Epoch 1 | Batch 3100/15682 | Loss: 0.0149 | LR: 1.51e-05 | Time: 0.096s
+2026-03-16 00:22:41,732 - INFO - Epoch 1 | Batch 3200/15682 | Loss: 0.0149 | LR: 1.53e-05 | Time: 0.096s
+2026-03-16 00:22:51,367 - INFO - Epoch 1 | Batch 3300/15682 | Loss: 0.0139 | LR: 1.55e-05 | Time: 0.095s
+2026-03-16 00:23:00,996 - INFO - Epoch 1 | Batch 3400/15682 | Loss: 0.0136 | LR: 1.57e-05 | Time: 0.095s
+2026-03-16 00:23:37,466 - INFO - Validation Loss: 0.0104
+2026-03-16 00:23:38,376 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:23:38,478 - INFO - Epoch 1 | Batch 3500/15682 | Loss: 0.0127 | LR: 1.59e-05 | Time: 0.097s
+2026-03-16 00:23:48,120 - INFO - Epoch 1 | Batch 3600/15682 | Loss: 0.0140 | LR: 1.61e-05 | Time: 0.095s
+2026-03-16 00:23:57,749 - INFO - Epoch 1 | Batch 3700/15682 | Loss: 0.0134 | LR: 1.64e-05 | Time: 0.095s
+2026-03-16 00:24:07,386 - INFO - Epoch 1 | Batch 3800/15682 | Loss: 0.0117 | LR: 1.66e-05 | Time: 0.095s
+2026-03-16 00:24:17,016 - INFO - Epoch 1 | Batch 3900/15682 | Loss: 0.0119 | LR: 1.69e-05 | Time: 0.095s
+2026-03-16 00:24:53,468 - INFO - Validation Loss: 0.0102
+2026-03-16 00:24:54,366 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:24:54,467 - INFO - Epoch 1 | Batch 4000/15682 | Loss: 0.0118 | LR: 1.71e-05 | Time: 0.096s
+2026-03-16 00:25:04,105 - INFO - Epoch 1 | Batch 4100/15682 | Loss: 0.0118 | LR: 1.74e-05 | Time: 0.095s
+2026-03-16 00:25:13,747 - INFO - Epoch 1 | Batch 4200/15682 | Loss: 0.0118 | LR: 1.76e-05 | Time: 0.096s
+2026-03-16 00:25:23,381 - INFO - Epoch 1 | Batch 4300/15682 | Loss: 0.0116 | LR: 1.79e-05 | Time: 0.096s
+2026-03-16 00:25:33,023 - INFO - Epoch 1 | Batch 4400/15682 | Loss: 0.0116 | LR: 1.82e-05 | Time: 0.096s
+2026-03-16 00:26:09,461 - INFO - Validation Loss: 0.0102
+2026-03-16 00:26:10,356 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:26:10,457 - INFO - Epoch 1 | Batch 4500/15682 | Loss: 0.0125 | LR: 1.85e-05 | Time: 0.097s
+2026-03-16 00:26:20,097 - INFO - Epoch 1 | Batch 4600/15682 | Loss: 0.0119 | LR: 1.87e-05 | Time: 0.096s
+2026-03-16 00:26:29,730 - INFO - Epoch 1 | Batch 4700/15682 | Loss: 0.0121 | LR: 1.90e-05 | Time: 0.095s
+2026-03-16 00:26:39,355 - INFO - Epoch 1 | Batch 4800/15682 | Loss: 0.0123 | LR: 1.93e-05 | Time: 0.096s
+2026-03-16 00:26:48,979 - INFO - Epoch 1 | Batch 4900/15682 | Loss: 0.0120 | LR: 1.96e-05 | Time: 0.096s
+2026-03-16 00:27:25,412 - INFO - Validation Loss: 0.0102
+2026-03-16 00:27:25,509 - INFO - Epoch 1 | Batch 5000/15682 | Loss: 0.0119 | LR: 2.00e-05 | Time: 0.096s
+2026-03-16 00:27:35,155 - INFO - Epoch 1 | Batch 5100/15682 | Loss: 0.0101 | LR: 2.03e-05 | Time: 0.096s
+2026-03-16 00:27:44,799 - INFO - Epoch 1 | Batch 5200/15682 | Loss: 0.0110 | LR: 2.06e-05 | Time: 0.095s
+2026-03-16 00:27:54,445 - INFO - Epoch 1 | Batch 5300/15682 | Loss: 0.0115 | LR: 2.09e-05 | Time: 0.096s
+2026-03-16 00:28:04,078 - INFO - Epoch 1 | Batch 5400/15682 | Loss: 0.0110 | LR: 2.13e-05 | Time: 0.095s
+2026-03-16 00:28:40,513 - INFO - Validation Loss: 0.0099
+2026-03-16 00:28:41,404 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:28:41,508 - INFO - Epoch 1 | Batch 5500/15682 | Loss: 0.0110 | LR: 2.16e-05 | Time: 0.098s
+2026-03-16 00:28:51,147 - INFO - Epoch 1 | Batch 5600/15682 | Loss: 0.0107 | LR: 2.20e-05 | Time: 0.095s
+2026-03-16 00:29:00,793 - INFO - Epoch 1 | Batch 5700/15682 | Loss: 0.0111 | LR: 2.23e-05 | Time: 0.096s
+2026-03-16 00:29:10,430 - INFO - Epoch 1 | Batch 5800/15682 | Loss: 0.0107 | LR: 2.27e-05 | Time: 0.096s
+2026-03-16 00:29:20,076 - INFO - Epoch 1 | Batch 5900/15682 | Loss: 0.0096 | LR: 2.30e-05 | Time: 0.096s
+2026-03-16 00:29:56,611 - INFO - Validation Loss: 0.0098
+2026-03-16 00:29:57,418 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:29:57,520 - INFO - Epoch 1 | Batch 6000/15682 | Loss: 0.0105 | LR: 2.34e-05 | Time: 0.098s
+2026-03-16 00:30:07,156 - INFO - Epoch 1 | Batch 6100/15682 | Loss: 0.0105 | LR: 2.38e-05 | Time: 0.096s
+2026-03-16 00:30:16,794 - INFO - Epoch 1 | Batch 6200/15682 | Loss: 0.0109 | LR: 2.42e-05 | Time: 0.096s
+2026-03-16 00:30:26,428 - INFO - Epoch 1 | Batch 6300/15682 | Loss: 0.0103 | LR: 2.46e-05 | Time: 0.096s
+2026-03-16 00:30:36,071 - INFO - Epoch 1 | Batch 6400/15682 | Loss: 0.0097 | LR: 2.50e-05 | Time: 0.095s
+2026-03-16 00:31:12,530 - INFO - Validation Loss: 0.0097
+2026-03-16 00:31:13,441 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:31:13,544 - INFO - Epoch 1 | Batch 6500/15682 | Loss: 0.0111 | LR: 2.54e-05 | Time: 0.097s
+2026-03-16 00:31:23,190 - INFO - Epoch 1 | Batch 6600/15682 | Loss: 0.0102 | LR: 2.58e-05 | Time: 0.096s
+2026-03-16 00:31:32,837 - INFO - Epoch 1 | Batch 6700/15682 | Loss: 0.0101 | LR: 2.62e-05 | Time: 0.096s
+2026-03-16 00:31:42,483 - INFO - Epoch 1 | Batch 6800/15682 | Loss: 0.0098 | LR: 2.66e-05 | Time: 0.096s
+2026-03-16 00:31:52,135 - INFO - Epoch 1 | Batch 6900/15682 | Loss: 0.0105 | LR: 2.70e-05 | Time: 0.096s
+2026-03-16 00:32:28,598 - INFO - Validation Loss: 0.0096
+2026-03-16 00:32:29,507 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:32:29,609 - INFO - Epoch 1 | Batch 7000/15682 | Loss: 0.0094 | LR: 2.75e-05 | Time: 0.097s
+2026-03-16 00:32:39,247 - INFO - Epoch 1 | Batch 7100/15682 | Loss: 0.0102 | LR: 2.79e-05 | Time: 0.095s
+2026-03-16 00:32:48,879 - INFO - Epoch 1 | Batch 7200/15682 | Loss: 0.0099 | LR: 2.83e-05 | Time: 0.096s
+2026-03-16 00:32:58,513 - INFO - Epoch 1 | Batch 7300/15682 | Loss: 0.0095 | LR: 2.88e-05 | Time: 0.095s
+2026-03-16 00:33:08,148 - INFO - Epoch 1 | Batch 7400/15682 | Loss: 0.0096 | LR: 2.92e-05 | Time: 0.096s
+2026-03-16 00:33:44,563 - INFO - Validation Loss: 0.0096
+2026-03-16 00:33:45,466 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:33:45,567 - INFO - Epoch 1 | Batch 7500/15682 | Loss: 0.0106 | LR: 2.97e-05 | Time: 0.097s
+2026-03-16 00:33:55,210 - INFO - Epoch 1 | Batch 7600/15682 | Loss: 0.0107 | LR: 3.02e-05 | Time: 0.096s
+2026-03-16 00:34:04,848 - INFO - Epoch 1 | Batch 7700/15682 | Loss: 0.0115 | LR: 3.06e-05 | Time: 0.095s
+2026-03-16 00:34:14,483 - INFO - Epoch 1 | Batch 7800/15682 | Loss: 0.0106 | LR: 3.11e-05 | Time: 0.096s
+2026-03-16 00:34:24,118 - INFO - Epoch 1 | Batch 7900/15682 | Loss: 0.0090 | LR: 3.16e-05 | Time: 0.095s
+2026-03-16 00:35:00,532 - INFO - Validation Loss: 0.0096
+2026-03-16 00:35:01,416 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:35:01,516 - INFO - Epoch 1 | Batch 8000/15682 | Loss: 0.0098 | LR: 3.21e-05 | Time: 0.097s
+2026-03-16 00:35:11,160 - INFO - Epoch 1 | Batch 8100/15682 | Loss: 0.0101 | LR: 3.26e-05 | Time: 0.096s
+2026-03-16 00:35:20,800 - INFO - Epoch 1 | Batch 8200/15682 | Loss: 0.0106 | LR: 3.31e-05 | Time: 0.095s
+2026-03-16 00:35:30,445 - INFO - Epoch 1 | Batch 8300/15682 | Loss: 0.0100 | LR: 3.36e-05 | Time: 0.096s
+2026-03-16 00:35:40,082 - INFO - Epoch 1 | Batch 8400/15682 | Loss: 0.0100 | LR: 3.41e-05 | Time: 0.096s
+2026-03-16 00:36:16,523 - INFO - Validation Loss: 0.0096
+2026-03-16 00:36:16,621 - INFO - Epoch 1 | Batch 8500/15682 | Loss: 0.0102 | LR: 3.46e-05 | Time: 0.096s
+2026-03-16 00:36:26,262 - INFO - Epoch 1 | Batch 8600/15682 | Loss: 0.0092 | LR: 3.51e-05 | Time: 0.096s
+2026-03-16 00:36:35,899 - INFO - Epoch 1 | Batch 8700/15682 | Loss: 0.0101 | LR: 3.56e-05 | Time: 0.096s
+2026-03-16 00:36:45,563 - INFO - Epoch 1 | Batch 8800/15682 | Loss: 0.0116 | LR: 3.62e-05 | Time: 0.096s
+2026-03-16 00:36:55,209 - INFO - Epoch 1 | Batch 8900/15682 | Loss: 0.0091 | LR: 3.67e-05 | Time: 0.096s
+2026-03-16 00:37:31,678 - INFO - Validation Loss: 0.0094
+2026-03-16 00:37:32,587 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:37:32,688 - INFO - Epoch 1 | Batch 9000/15682 | Loss: 0.0101 | LR: 3.72e-05 | Time: 0.097s
+2026-03-16 00:37:42,336 - INFO - Epoch 1 | Batch 9100/15682 | Loss: 0.0110 | LR: 3.78e-05 | Time: 0.095s
+2026-03-16 00:37:51,990 - INFO - Epoch 1 | Batch 9200/15682 | Loss: 0.0099 | LR: 3.83e-05 | Time: 0.096s
+2026-03-16 00:38:01,635 - INFO - Epoch 1 | Batch 9300/15682 | Loss: 0.0104 | LR: 3.89e-05 | Time: 0.096s
+2026-03-16 00:38:11,285 - INFO - Epoch 1 | Batch 9400/15682 | Loss: 0.0098 | LR: 3.95e-05 | Time: 0.096s
+2026-03-16 00:38:47,714 - INFO - Validation Loss: 0.0094
+2026-03-16 00:38:48,606 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:38:48,707 - INFO - Epoch 1 | Batch 9500/15682 | Loss: 0.0101 | LR: 4.00e-05 | Time: 0.097s
+2026-03-16 00:38:58,342 - INFO - Epoch 1 | Batch 9600/15682 | Loss: 0.0084 | LR: 4.06e-05 | Time: 0.095s
+2026-03-16 00:39:07,985 - INFO - Epoch 1 | Batch 9700/15682 | Loss: 0.0088 | LR: 4.12e-05 | Time: 0.095s
+2026-03-16 00:39:17,621 - INFO - Epoch 1 | Batch 9800/15682 | Loss: 0.0106 | LR: 4.18e-05 | Time: 0.095s
+2026-03-16 00:39:27,254 - INFO - Epoch 1 | Batch 9900/15682 | Loss: 0.0099 | LR: 4.23e-05 | Time: 0.095s
+2026-03-16 00:40:03,703 - INFO - Validation Loss: 0.0094
+2026-03-16 00:40:03,800 - INFO - Epoch 1 | Batch 10000/15682 | Loss: 0.0112 | LR: 4.29e-05 | Time: 0.096s
+2026-03-16 00:40:13,449 - INFO - Epoch 1 | Batch 10100/15682 | Loss: 0.0101 | LR: 4.35e-05 | Time: 0.096s
+2026-03-16 00:40:23,079 - INFO - Epoch 1 | Batch 10200/15682 | Loss: 0.0100 | LR: 4.41e-05 | Time: 0.095s
+2026-03-16 00:40:32,709 - INFO - Epoch 1 | Batch 10300/15682 | Loss: 0.0109 | LR: 4.47e-05 | Time: 0.095s
+2026-03-16 00:40:42,342 - INFO - Epoch 1 | Batch 10400/15682 | Loss: 0.0112 | LR: 4.54e-05 | Time: 0.096s
+2026-03-16 00:41:18,764 - INFO - Validation Loss: 0.0092
+2026-03-16 00:41:19,677 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:41:19,779 - INFO - Epoch 1 | Batch 10500/15682 | Loss: 0.0109 | LR: 4.60e-05 | Time: 0.097s
+2026-03-16 00:41:29,416 - INFO - Epoch 1 | Batch 10600/15682 | Loss: 0.0107 | LR: 4.66e-05 | Time: 0.096s
+2026-03-16 00:41:39,053 - INFO - Epoch 1 | Batch 10700/15682 | Loss: 0.0100 | LR: 4.72e-05 | Time: 0.096s
+2026-03-16 00:41:48,689 - INFO - Epoch 1 | Batch 10800/15682 | Loss: 0.0093 | LR: 4.79e-05 | Time: 0.095s
+2026-03-16 00:41:58,329 - INFO - Epoch 1 | Batch 10900/15682 | Loss: 0.0103 | LR: 4.85e-05 | Time: 0.095s
+2026-03-16 00:42:34,785 - INFO - Validation Loss: 0.0093
+2026-03-16 00:42:34,882 - INFO - Epoch 1 | Batch 11000/15682 | Loss: 0.0102 | LR: 4.91e-05 | Time: 0.096s
+2026-03-16 00:42:44,511 - INFO - Epoch 1 | Batch 11100/15682 | Loss: 0.0100 | LR: 4.98e-05 | Time: 0.095s
+2026-03-16 00:42:54,148 - INFO - Epoch 1 | Batch 11200/15682 | Loss: 0.0096 | LR: 5.04e-05 | Time: 0.095s
+2026-03-16 00:43:03,780 - INFO - Epoch 1 | Batch 11300/15682 | Loss: 0.0097 | LR: 5.11e-05 | Time: 0.095s
+2026-03-16 00:43:13,417 - INFO - Epoch 1 | Batch 11400/15682 | Loss: 0.0098 | LR: 5.18e-05 | Time: 0.095s
+2026-03-16 00:43:49,842 - INFO - Validation Loss: 0.0090
+2026-03-16 00:43:50,728 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:43:50,829 - INFO - Epoch 1 | Batch 11500/15682 | Loss: 0.0083 | LR: 5.24e-05 | Time: 0.097s
+2026-03-16 00:44:00,469 - INFO - Epoch 1 | Batch 11600/15682 | Loss: 0.0101 | LR: 5.31e-05 | Time: 0.096s
+2026-03-16 00:44:10,107 - INFO - Epoch 1 | Batch 11700/15682 | Loss: 0.0101 | LR: 5.38e-05 | Time: 0.096s
+2026-03-16 00:44:19,750 - INFO - Epoch 1 | Batch 11800/15682 | Loss: 0.0102 | LR: 5.44e-05 | Time: 0.096s
+2026-03-16 00:44:29,382 - INFO - Epoch 1 | Batch 11900/15682 | Loss: 0.0101 | LR: 5.51e-05 | Time: 0.096s
+2026-03-16 00:45:05,787 - INFO - Validation Loss: 0.0091
+2026-03-16 00:45:05,884 - INFO - Epoch 1 | Batch 12000/15682 | Loss: 0.0085 | LR: 5.58e-05 | Time: 0.096s
+2026-03-16 00:45:15,530 - INFO - Epoch 1 | Batch 12100/15682 | Loss: 0.0108 | LR: 5.65e-05 | Time: 0.095s
+2026-03-16 00:45:25,159 - INFO - Epoch 1 | Batch 12200/15682 | Loss: 0.0087 | LR: 5.72e-05 | Time: 0.096s
+2026-03-16 00:45:34,798 - INFO - Epoch 1 | Batch 12300/15682 | Loss: 0.0090 | LR: 5.79e-05 | Time: 0.095s
+2026-03-16 00:45:44,430 - INFO - Epoch 1 | Batch 12400/15682 | Loss: 0.0094 | LR: 5.86e-05 | Time: 0.095s
+2026-03-16 00:46:20,894 - INFO - Validation Loss: 0.0093
+2026-03-16 00:46:20,991 - INFO - Epoch 1 | Batch 12500/15682 | Loss: 0.0105 | LR: 5.93e-05 | Time: 0.096s
+2026-03-16 00:46:30,625 - INFO - Epoch 1 | Batch 12600/15682 | Loss: 0.0083 | LR: 6.00e-05 | Time: 0.095s
+2026-03-16 00:46:40,246 - INFO - Epoch 1 | Batch 12700/15682 | Loss: 0.0098 | LR: 6.08e-05 | Time: 0.095s
+2026-03-16 00:46:49,879 - INFO - Epoch 1 | Batch 12800/15682 | Loss: 0.0103 | LR: 6.15e-05 | Time: 0.095s
+2026-03-16 00:46:59,501 - INFO - Epoch 1 | Batch 12900/15682 | Loss: 0.0090 | LR: 6.22e-05 | Time: 0.095s
+2026-03-16 00:47:35,876 - INFO - Validation Loss: 0.0089
+2026-03-16 00:47:36,721 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:47:36,823 - INFO - Epoch 1 | Batch 13000/15682 | Loss: 0.0088 | LR: 6.29e-05 | Time: 0.097s
+2026-03-16 00:47:46,453 - INFO - Epoch 1 | Batch 13100/15682 | Loss: 0.0091 | LR: 6.37e-05 | Time: 0.095s
+2026-03-16 00:47:56,102 - INFO - Epoch 1 | Batch 13200/15682 | Loss: 0.0090 | LR: 6.44e-05 | Time: 0.095s
+2026-03-16 00:48:05,738 - INFO - Epoch 1 | Batch 13300/15682 | Loss: 0.0093 | LR: 6.52e-05 | Time: 0.095s
+2026-03-16 00:48:15,369 - INFO - Epoch 1 | Batch 13400/15682 | Loss: 0.0094 | LR: 6.59e-05 | Time: 0.096s
+2026-03-16 00:48:51,778 - INFO - Validation Loss: 0.0090
+2026-03-16 00:48:51,875 - INFO - Epoch 1 | Batch 13500/15682 | Loss: 0.0095 | LR: 6.67e-05 | Time: 0.096s
+2026-03-16 00:49:01,488 - INFO - Epoch 1 | Batch 13600/15682 | Loss: 0.0081 | LR: 6.74e-05 | Time: 0.095s
+2026-03-16 00:49:11,094 - INFO - Epoch 1 | Batch 13700/15682 | Loss: 0.0088 | LR: 6.82e-05 | Time: 0.095s
+2026-03-16 00:49:20,705 - INFO - Epoch 1 | Batch 13800/15682 | Loss: 0.0086 | LR: 6.89e-05 | Time: 0.095s
+2026-03-16 00:49:30,315 - INFO - Epoch 1 | Batch 13900/15682 | Loss: 0.0093 | LR: 6.97e-05 | Time: 0.095s
+2026-03-16 00:50:06,708 - INFO - Validation Loss: 0.0089
+2026-03-16 00:50:07,617 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:50:07,717 - INFO - Epoch 1 | Batch 14000/15682 | Loss: 0.0084 | LR: 7.05e-05 | Time: 0.096s
+2026-03-16 00:50:17,330 - INFO - Epoch 1 | Batch 14100/15682 | Loss: 0.0106 | LR: 7.13e-05 | Time: 0.095s
+2026-03-16 00:50:26,945 - INFO - Epoch 1 | Batch 14200/15682 | Loss: 0.0090 | LR: 7.20e-05 | Time: 0.095s
+2026-03-16 00:50:36,558 - INFO - Epoch 1 | Batch 14300/15682 | Loss: 0.0088 | LR: 7.28e-05 | Time: 0.095s
+2026-03-16 00:50:46,172 - INFO - Epoch 1 | Batch 14400/15682 | Loss: 0.0093 | LR: 7.36e-05 | Time: 0.095s
+2026-03-16 00:51:22,555 - INFO - Validation Loss: 0.0088
+2026-03-16 00:51:23,368 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:51:23,469 - INFO - Epoch 1 | Batch 14500/15682 | Loss: 0.0088 | LR: 7.44e-05 | Time: 0.097s
+2026-03-16 00:51:33,081 - INFO - Epoch 1 | Batch 14600/15682 | Loss: 0.0083 | LR: 7.52e-05 | Time: 0.095s
+2026-03-16 00:51:42,691 - INFO - Epoch 1 | Batch 14700/15682 | Loss: 0.0099 | LR: 7.60e-05 | Time: 0.095s
+2026-03-16 00:51:52,301 - INFO - Epoch 1 | Batch 14800/15682 | Loss: 0.0097 | LR: 7.68e-05 | Time: 0.095s
+2026-03-16 00:52:01,915 - INFO - Epoch 1 | Batch 14900/15682 | Loss: 0.0092 | LR: 7.76e-05 | Time: 0.095s
+2026-03-16 00:52:38,285 - INFO - Validation Loss: 0.0089
+2026-03-16 00:52:38,382 - INFO - Epoch 1 | Batch 15000/15682 | Loss: 0.0106 | LR: 7.84e-05 | Time: 0.096s
+2026-03-16 00:52:47,993 - INFO - Epoch 1 | Batch 15100/15682 | Loss: 0.0100 | LR: 7.92e-05 | Time: 0.095s
+2026-03-16 00:52:57,602 - INFO - Epoch 1 | Batch 15200/15682 | Loss: 0.0088 | LR: 8.00e-05 | Time: 0.095s
+2026-03-16 00:53:07,214 - INFO - Epoch 1 | Batch 15300/15682 | Loss: 0.0091 | LR: 8.09e-05 | Time: 0.095s
+2026-03-16 00:53:16,824 - INFO - Epoch 1 | Batch 15400/15682 | Loss: 0.0096 | LR: 8.17e-05 | Time: 0.095s
+2026-03-16 00:53:53,172 - INFO - Validation Loss: 0.0089
+2026-03-16 00:53:53,269 - INFO - Epoch 1 | Batch 15500/15682 | Loss: 0.0079 | LR: 8.25e-05 | Time: 0.096s
+2026-03-16 00:54:02,889 - INFO - Epoch 1 | Batch 15600/15682 | Loss: 0.0093 | LR: 8.33e-05 | Time: 0.095s
+2026-03-16 00:54:37,547 - INFO - Epoch 1 completed | Train Loss: 0.1925 | Val Loss: 0.0088 | Time: 2391.39s
+2026-03-16 00:54:37,685 - INFO - Epoch 2 | Batch 0/15682 | Loss: 0.0087 | LR: 8.40e-05 | Time: 0.096s
+2026-03-16 00:54:47,295 - INFO - Epoch 2 | Batch 100/15682 | Loss: 0.0093 | LR: 8.48e-05 | Time: 0.095s
+2026-03-16 00:54:56,905 - INFO - Epoch 2 | Batch 200/15682 | Loss: 0.0092 | LR: 8.57e-05 | Time: 0.095s
+2026-03-16 00:55:06,521 - INFO - Epoch 2 | Batch 300/15682 | Loss: 0.0089 | LR: 8.65e-05 | Time: 0.095s
+2026-03-16 00:55:34,990 - INFO - Validation Loss: 0.0089
+2026-03-16 00:55:42,967 - INFO - Epoch 2 | Batch 400/15682 | Loss: 0.0082 | LR: 8.74e-05 | Time: 0.095s
+2026-03-16 00:55:52,576 - INFO - Epoch 2 | Batch 500/15682 | Loss: 0.0084 | LR: 8.82e-05 | Time: 0.095s
+2026-03-16 00:56:02,184 - INFO - Epoch 2 | Batch 600/15682 | Loss: 0.0094 | LR: 8.91e-05 | Time: 0.095s
+2026-03-16 00:56:11,803 - INFO - Epoch 2 | Batch 700/15682 | Loss: 0.0080 | LR: 8.99e-05 | Time: 0.095s
+2026-03-16 00:56:21,417 - INFO - Epoch 2 | Batch 800/15682 | Loss: 0.0089 | LR: 9.08e-05 | Time: 0.095s
+2026-03-16 00:56:49,912 - INFO - Validation Loss: 0.0086
+2026-03-16 00:56:50,814 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 00:56:58,799 - INFO - Epoch 2 | Batch 900/15682 | Loss: 0.0081 | LR: 9.16e-05 | Time: 0.095s
+2026-03-16 00:57:08,408 - INFO - Epoch 2 | Batch 1000/15682 | Loss: 0.0085 | LR: 9.25e-05 | Time: 0.095s
+2026-03-16 00:57:18,019 - INFO - Epoch 2 | Batch 1100/15682 | Loss: 0.0095 | LR: 9.34e-05 | Time: 0.095s
+2026-03-16 00:57:27,626 - INFO - Epoch 2 | Batch 1200/15682 | Loss: 0.0104 | LR: 9.42e-05 | Time: 0.095s
+2026-03-16 00:57:37,241 - INFO - Epoch 2 | Batch 1300/15682 | Loss: 0.0090 | LR: 9.51e-05 | Time: 0.095s
+2026-03-16 00:58:05,759 - INFO - Validation Loss: 0.0087
+2026-03-16 00:58:13,744 - INFO - Epoch 2 | Batch 1400/15682 | Loss: 0.0089 | LR: 9.60e-05 | Time: 0.095s
+2026-03-16 00:58:23,367 - INFO - Epoch 2 | Batch 1500/15682 | Loss: 0.0071 | LR: 9.68e-05 | Time: 0.095s
+2026-03-16 00:58:32,978 - INFO - Epoch 2 | Batch 1600/15682 | Loss: 0.0092 | LR: 9.77e-05 | Time: 0.095s
+2026-03-16 00:58:42,593 - INFO - Epoch 2 | Batch 1700/15682 | Loss: 0.0088 | LR: 9.86e-05 | Time: 0.095s
+2026-03-16 00:58:52,203 - INFO - Epoch 2 | Batch 1800/15682 | Loss: 0.0090 | LR: 9.95e-05 | Time: 0.095s
+2026-03-16 00:59:20,698 - INFO - Validation Loss: 0.0087
+2026-03-16 00:59:28,681 - INFO - Epoch 2 | Batch 1900/15682 | Loss: 0.0102 | LR: 1.00e-04 | Time: 0.095s
+2026-03-16 00:59:38,289 - INFO - Epoch 2 | Batch 2000/15682 | Loss: 0.0082 | LR: 1.01e-04 | Time: 0.095s
+2026-03-16 00:59:47,894 - INFO - Epoch 2 | Batch 2100/15682 | Loss: 0.0101 | LR: 1.02e-04 | Time: 0.096s
+2026-03-16 00:59:57,501 - INFO - Epoch 2 | Batch 2200/15682 | Loss: 0.0100 | LR: 1.03e-04 | Time: 0.095s
+2026-03-16 01:00:07,110 - INFO - Epoch 2 | Batch 2300/15682 | Loss: 0.0084 | LR: 1.04e-04 | Time: 0.095s
+2026-03-16 01:00:35,610 - INFO - Validation Loss: 0.0085
+2026-03-16 01:00:36,504 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:00:44,488 - INFO - Epoch 2 | Batch 2400/15682 | Loss: 0.0094 | LR: 1.05e-04 | Time: 0.095s
+2026-03-16 01:00:54,096 - INFO - Epoch 2 | Batch 2500/15682 | Loss: 0.0096 | LR: 1.06e-04 | Time: 0.095s
+2026-03-16 01:01:03,703 - INFO - Epoch 2 | Batch 2600/15682 | Loss: 0.0087 | LR: 1.07e-04 | Time: 0.095s
+2026-03-16 01:01:13,310 - INFO - Epoch 2 | Batch 2700/15682 | Loss: 0.0091 | LR: 1.08e-04 | Time: 0.095s
+2026-03-16 01:01:22,918 - INFO - Epoch 2 | Batch 2800/15682 | Loss: 0.0080 | LR: 1.08e-04 | Time: 0.095s
+2026-03-16 01:01:51,379 - INFO - Validation Loss: 0.0087
+2026-03-16 01:01:59,356 - INFO - Epoch 2 | Batch 2900/15682 | Loss: 0.0098 | LR: 1.09e-04 | Time: 0.095s
+2026-03-16 01:02:08,974 - INFO - Epoch 2 | Batch 3000/15682 | Loss: 0.0094 | LR: 1.10e-04 | Time: 0.096s
+2026-03-16 01:02:18,584 - INFO - Epoch 2 | Batch 3100/15682 | Loss: 0.0082 | LR: 1.11e-04 | Time: 0.095s
+2026-03-16 01:02:28,216 - INFO - Epoch 2 | Batch 3200/15682 | Loss: 0.0095 | LR: 1.12e-04 | Time: 0.095s
+2026-03-16 01:02:37,828 - INFO - Epoch 2 | Batch 3300/15682 | Loss: 0.0103 | LR: 1.13e-04 | Time: 0.095s
+2026-03-16 01:03:06,312 - INFO - Validation Loss: 0.0085
+2026-03-16 01:03:07,165 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:03:15,142 - INFO - Epoch 2 | Batch 3400/15682 | Loss: 0.0079 | LR: 1.14e-04 | Time: 0.095s
+2026-03-16 01:03:24,749 - INFO - Epoch 2 | Batch 3500/15682 | Loss: 0.0106 | LR: 1.15e-04 | Time: 0.095s
+2026-03-16 01:03:34,350 - INFO - Epoch 2 | Batch 3600/15682 | Loss: 0.0085 | LR: 1.16e-04 | Time: 0.095s
+2026-03-16 01:03:43,951 - INFO - Epoch 2 | Batch 3700/15682 | Loss: 0.0079 | LR: 1.17e-04 | Time: 0.095s
+2026-03-16 01:03:53,559 - INFO - Epoch 2 | Batch 3800/15682 | Loss: 0.0082 | LR: 1.18e-04 | Time: 0.095s
+2026-03-16 01:04:22,042 - INFO - Validation Loss: 0.0085
+2026-03-16 01:04:22,946 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:04:30,932 - INFO - Epoch 2 | Batch 3900/15682 | Loss: 0.0092 | LR: 1.19e-04 | Time: 0.095s
+2026-03-16 01:04:40,547 - INFO - Epoch 2 | Batch 4000/15682 | Loss: 0.0078 | LR: 1.19e-04 | Time: 0.096s
+2026-03-16 01:04:50,161 - INFO - Epoch 2 | Batch 4100/15682 | Loss: 0.0083 | LR: 1.20e-04 | Time: 0.096s
+2026-03-16 01:04:59,770 - INFO - Epoch 2 | Batch 4200/15682 | Loss: 0.0075 | LR: 1.21e-04 | Time: 0.095s
+2026-03-16 01:05:09,379 - INFO - Epoch 2 | Batch 4300/15682 | Loss: 0.0081 | LR: 1.22e-04 | Time: 0.095s
+2026-03-16 01:05:37,841 - INFO - Validation Loss: 0.0084
+2026-03-16 01:05:38,750 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:05:46,737 - INFO - Epoch 2 | Batch 4400/15682 | Loss: 0.0083 | LR: 1.23e-04 | Time: 0.095s
+2026-03-16 01:05:56,346 - INFO - Epoch 2 | Batch 4500/15682 | Loss: 0.0091 | LR: 1.24e-04 | Time: 0.095s
+2026-03-16 01:06:05,954 - INFO - Epoch 2 | Batch 4600/15682 | Loss: 0.0089 | LR: 1.25e-04 | Time: 0.095s
+2026-03-16 01:06:15,565 - INFO - Epoch 2 | Batch 4700/15682 | Loss: 0.0102 | LR: 1.26e-04 | Time: 0.095s
+2026-03-16 01:06:25,178 - INFO - Epoch 2 | Batch 4800/15682 | Loss: 0.0095 | LR: 1.27e-04 | Time: 0.096s
+2026-03-16 01:06:53,677 - INFO - Validation Loss: 0.0083
+2026-03-16 01:06:54,579 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:07:02,565 - INFO - Epoch 2 | Batch 4900/15682 | Loss: 0.0103 | LR: 1.28e-04 | Time: 0.095s
+2026-03-16 01:07:12,187 - INFO - Epoch 2 | Batch 5000/15682 | Loss: 0.0075 | LR: 1.29e-04 | Time: 0.095s
+2026-03-16 01:07:21,798 - INFO - Epoch 2 | Batch 5100/15682 | Loss: 0.0089 | LR: 1.30e-04 | Time: 0.095s
+2026-03-16 01:07:31,423 - INFO - Epoch 2 | Batch 5200/15682 | Loss: 0.0073 | LR: 1.31e-04 | Time: 0.095s
+2026-03-16 01:07:41,029 - INFO - Epoch 2 | Batch 5300/15682 | Loss: 0.0072 | LR: 1.32e-04 | Time: 0.095s
+2026-03-16 01:08:09,523 - INFO - Validation Loss: 0.0083
+2026-03-16 01:08:10,418 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:08:18,408 - INFO - Epoch 2 | Batch 5400/15682 | Loss: 0.0087 | LR: 1.33e-04 | Time: 0.095s
+2026-03-16 01:08:28,023 - INFO - Epoch 2 | Batch 5500/15682 | Loss: 0.0087 | LR: 1.34e-04 | Time: 0.095s
+2026-03-16 01:08:37,643 - INFO - Epoch 2 | Batch 5600/15682 | Loss: 0.0087 | LR: 1.35e-04 | Time: 0.095s
+2026-03-16 01:08:47,262 - INFO - Epoch 2 | Batch 5700/15682 | Loss: 0.0089 | LR: 1.35e-04 | Time: 0.095s
+2026-03-16 01:08:56,878 - INFO - Epoch 2 | Batch 5800/15682 | Loss: 0.0088 | LR: 1.36e-04 | Time: 0.095s
+2026-03-16 01:09:25,351 - INFO - Validation Loss: 0.0082
+2026-03-16 01:09:26,240 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:09:34,223 - INFO - Epoch 2 | Batch 5900/15682 | Loss: 0.0087 | LR: 1.37e-04 | Time: 0.095s
+2026-03-16 01:09:43,833 - INFO - Epoch 2 | Batch 6000/15682 | Loss: 0.0072 | LR: 1.38e-04 | Time: 0.095s
+2026-03-16 01:09:53,445 - INFO - Epoch 2 | Batch 6100/15682 | Loss: 0.0074 | LR: 1.39e-04 | Time: 0.096s
+2026-03-16 01:10:03,056 - INFO - Epoch 2 | Batch 6200/15682 | Loss: 0.0080 | LR: 1.40e-04 | Time: 0.095s
+2026-03-16 01:10:12,667 - INFO - Epoch 2 | Batch 6300/15682 | Loss: 0.0091 | LR: 1.41e-04 | Time: 0.095s
+2026-03-16 01:10:41,179 - INFO - Validation Loss: 0.0083
+2026-03-16 01:10:49,170 - INFO - Epoch 2 | Batch 6400/15682 | Loss: 0.0085 | LR: 1.42e-04 | Time: 0.095s
+2026-03-16 01:10:58,795 - INFO - Epoch 2 | Batch 6500/15682 | Loss: 0.0080 | LR: 1.43e-04 | Time: 0.096s
+2026-03-16 01:11:08,420 - INFO - Epoch 2 | Batch 6600/15682 | Loss: 0.0094 | LR: 1.44e-04 | Time: 0.095s
+2026-03-16 01:11:18,037 - INFO - Epoch 2 | Batch 6700/15682 | Loss: 0.0085 | LR: 1.45e-04 | Time: 0.095s
+2026-03-16 01:11:27,654 - INFO - Epoch 2 | Batch 6800/15682 | Loss: 0.0087 | LR: 1.46e-04 | Time: 0.095s
+2026-03-16 01:11:56,178 - INFO - Validation Loss: 0.0082
+2026-03-16 01:12:04,179 - INFO - Epoch 2 | Batch 6900/15682 | Loss: 0.0092 | LR: 1.47e-04 | Time: 0.095s
+2026-03-16 01:12:13,833 - INFO - Epoch 2 | Batch 7000/15682 | Loss: 0.0094 | LR: 1.48e-04 | Time: 0.095s
+2026-03-16 01:12:23,501 - INFO - Epoch 2 | Batch 7100/15682 | Loss: 0.0091 | LR: 1.49e-04 | Time: 0.095s
+2026-03-16 01:12:33,129 - INFO - Epoch 2 | Batch 7200/15682 | Loss: 0.0085 | LR: 1.50e-04 | Time: 0.095s
+2026-03-16 01:12:42,768 - INFO - Epoch 2 | Batch 7300/15682 | Loss: 0.0084 | LR: 1.51e-04 | Time: 0.096s
+2026-03-16 01:13:11,341 - INFO - Validation Loss: 0.0081
+2026-03-16 01:13:12,151 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:13:20,144 - INFO - Epoch 2 | Batch 7400/15682 | Loss: 0.0095 | LR: 1.52e-04 | Time: 0.096s
+2026-03-16 01:13:29,773 - INFO - Epoch 2 | Batch 7500/15682 | Loss: 0.0075 | LR: 1.53e-04 | Time: 0.096s
+2026-03-16 01:13:39,426 - INFO - Epoch 2 | Batch 7600/15682 | Loss: 0.0079 | LR: 1.54e-04 | Time: 0.096s
+2026-03-16 01:13:49,072 - INFO - Epoch 2 | Batch 7700/15682 | Loss: 0.0077 | LR: 1.55e-04 | Time: 0.096s
+2026-03-16 01:13:58,711 - INFO - Epoch 2 | Batch 7800/15682 | Loss: 0.0093 | LR: 1.56e-04 | Time: 0.096s
+2026-03-16 01:14:27,280 - INFO - Validation Loss: 0.0081
+2026-03-16 01:14:35,289 - INFO - Epoch 2 | Batch 7900/15682 | Loss: 0.0082 | LR: 1.57e-04 | Time: 0.096s
+2026-03-16 01:14:44,930 - INFO - Epoch 2 | Batch 8000/15682 | Loss: 0.0085 | LR: 1.58e-04 | Time: 0.096s
+2026-03-16 01:14:54,568 - INFO - Epoch 2 | Batch 8100/15682 | Loss: 0.0087 | LR: 1.59e-04 | Time: 0.096s
+2026-03-16 01:15:04,216 - INFO - Epoch 2 | Batch 8200/15682 | Loss: 0.0076 | LR: 1.59e-04 | Time: 0.096s
+2026-03-16 01:15:13,847 - INFO - Epoch 2 | Batch 8300/15682 | Loss: 0.0092 | LR: 1.60e-04 | Time: 0.096s
+2026-03-16 01:15:42,399 - INFO - Validation Loss: 0.0081
+2026-03-16 01:15:43,307 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:15:51,317 - INFO - Epoch 2 | Batch 8400/15682 | Loss: 0.0082 | LR: 1.61e-04 | Time: 0.096s
+2026-03-16 01:16:00,961 - INFO - Epoch 2 | Batch 8500/15682 | Loss: 0.0077 | LR: 1.62e-04 | Time: 0.096s
+2026-03-16 01:16:10,605 - INFO - Epoch 2 | Batch 8600/15682 | Loss: 0.0091 | LR: 1.63e-04 | Time: 0.096s
+2026-03-16 01:16:20,261 - INFO - Epoch 2 | Batch 8700/15682 | Loss: 0.0081 | LR: 1.64e-04 | Time: 0.096s
+2026-03-16 01:16:29,902 - INFO - Epoch 2 | Batch 8800/15682 | Loss: 0.0089 | LR: 1.65e-04 | Time: 0.096s
+2026-03-16 01:16:58,512 - INFO - Validation Loss: 0.0081
+2026-03-16 01:16:59,389 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:17:07,404 - INFO - Epoch 2 | Batch 8900/15682 | Loss: 0.0085 | LR: 1.66e-04 | Time: 0.096s
+2026-03-16 01:17:17,049 - INFO - Epoch 2 | Batch 9000/15682 | Loss: 0.0074 | LR: 1.67e-04 | Time: 0.096s
+2026-03-16 01:17:26,692 - INFO - Epoch 2 | Batch 9100/15682 | Loss: 0.0081 | LR: 1.68e-04 | Time: 0.096s
+2026-03-16 01:17:36,334 - INFO - Epoch 2 | Batch 9200/15682 | Loss: 0.0082 | LR: 1.69e-04 | Time: 0.096s
+2026-03-16 01:17:45,982 - INFO - Epoch 2 | Batch 9300/15682 | Loss: 0.0069 | LR: 1.70e-04 | Time: 0.096s
+2026-03-16 01:18:14,582 - INFO - Validation Loss: 0.0081
+2026-03-16 01:18:22,597 - INFO - Epoch 2 | Batch 9400/15682 | Loss: 0.0084 | LR: 1.71e-04 | Time: 0.096s
+2026-03-16 01:18:32,246 - INFO - Epoch 2 | Batch 9500/15682 | Loss: 0.0086 | LR: 1.72e-04 | Time: 0.096s
+2026-03-16 01:18:41,912 - INFO - Epoch 2 | Batch 9600/15682 | Loss: 0.0085 | LR: 1.73e-04 | Time: 0.096s
+2026-03-16 01:18:51,562 - INFO - Epoch 2 | Batch 9700/15682 | Loss: 0.0084 | LR: 1.74e-04 | Time: 0.096s
+2026-03-16 01:19:01,212 - INFO - Epoch 2 | Batch 9800/15682 | Loss: 0.0084 | LR: 1.75e-04 | Time: 0.096s
+2026-03-16 01:19:29,819 - INFO - Validation Loss: 0.0081
+2026-03-16 01:19:37,841 - INFO - Epoch 2 | Batch 9900/15682 | Loss: 0.0071 | LR: 1.76e-04 | Time: 0.096s
+2026-03-16 01:19:47,486 - INFO - Epoch 2 | Batch 10000/15682 | Loss: 0.0084 | LR: 1.77e-04 | Time: 0.096s
+2026-03-16 01:19:57,133 - INFO - Epoch 2 | Batch 10100/15682 | Loss: 0.0092 | LR: 1.78e-04 | Time: 0.096s
+2026-03-16 01:20:06,780 - INFO - Epoch 2 | Batch 10200/15682 | Loss: 0.0092 | LR: 1.79e-04 | Time: 0.096s
+2026-03-16 01:20:16,424 - INFO - Epoch 2 | Batch 10300/15682 | Loss: 0.0084 | LR: 1.80e-04 | Time: 0.096s
+2026-03-16 01:20:45,040 - INFO - Validation Loss: 0.0080
+2026-03-16 01:20:45,923 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:20:53,932 - INFO - Epoch 2 | Batch 10400/15682 | Loss: 0.0080 | LR: 1.81e-04 | Time: 0.096s
+2026-03-16 01:21:03,573 - INFO - Epoch 2 | Batch 10500/15682 | Loss: 0.0073 | LR: 1.81e-04 | Time: 0.096s
+2026-03-16 01:21:13,211 - INFO - Epoch 2 | Batch 10600/15682 | Loss: 0.0078 | LR: 1.82e-04 | Time: 0.096s
+2026-03-16 01:21:22,851 - INFO - Epoch 2 | Batch 10700/15682 | Loss: 0.0090 | LR: 1.83e-04 | Time: 0.096s
+2026-03-16 01:21:32,489 - INFO - Epoch 2 | Batch 10800/15682 | Loss: 0.0086 | LR: 1.84e-04 | Time: 0.096s
+2026-03-16 01:22:01,059 - INFO - Validation Loss: 0.0079
+2026-03-16 01:22:01,854 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:22:09,859 - INFO - Epoch 2 | Batch 10900/15682 | Loss: 0.0070 | LR: 1.85e-04 | Time: 0.096s
+2026-03-16 01:22:19,501 - INFO - Epoch 2 | Batch 11000/15682 | Loss: 0.0078 | LR: 1.86e-04 | Time: 0.096s
+2026-03-16 01:22:29,144 - INFO - Epoch 2 | Batch 11100/15682 | Loss: 0.0081 | LR: 1.87e-04 | Time: 0.096s
+2026-03-16 01:22:38,787 - INFO - Epoch 2 | Batch 11200/15682 | Loss: 0.0095 | LR: 1.88e-04 | Time: 0.096s
+2026-03-16 01:22:48,437 - INFO - Epoch 2 | Batch 11300/15682 | Loss: 0.0090 | LR: 1.89e-04 | Time: 0.096s
+2026-03-16 01:23:17,019 - INFO - Validation Loss: 0.0080
+2026-03-16 01:23:25,019 - INFO - Epoch 2 | Batch 11400/15682 | Loss: 0.0072 | LR: 1.90e-04 | Time: 0.096s
+2026-03-16 01:23:34,666 - INFO - Epoch 2 | Batch 11500/15682 | Loss: 0.0077 | LR: 1.91e-04 | Time: 0.096s
+2026-03-16 01:23:44,302 - INFO - Epoch 2 | Batch 11600/15682 | Loss: 0.0086 | LR: 1.92e-04 | Time: 0.096s
+2026-03-16 01:23:53,940 - INFO - Epoch 2 | Batch 11700/15682 | Loss: 0.0077 | LR: 1.93e-04 | Time: 0.096s
+2026-03-16 01:24:03,582 - INFO - Epoch 2 | Batch 11800/15682 | Loss: 0.0080 | LR: 1.94e-04 | Time: 0.096s
+2026-03-16 01:24:32,181 - INFO - Validation Loss: 0.0079
+2026-03-16 01:24:33,109 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:24:41,119 - INFO - Epoch 2 | Batch 11900/15682 | Loss: 0.0084 | LR: 1.95e-04 | Time: 0.096s
+2026-03-16 01:24:50,758 - INFO - Epoch 2 | Batch 12000/15682 | Loss: 0.0078 | LR: 1.95e-04 | Time: 0.096s
+2026-03-16 01:25:00,396 - INFO - Epoch 2 | Batch 12100/15682 | Loss: 0.0076 | LR: 1.96e-04 | Time: 0.096s
+2026-03-16 01:25:10,044 - INFO - Epoch 2 | Batch 12200/15682 | Loss: 0.0087 | LR: 1.97e-04 | Time: 0.096s
+2026-03-16 01:25:19,682 - INFO - Epoch 2 | Batch 12300/15682 | Loss: 0.0091 | LR: 1.98e-04 | Time: 0.096s
+2026-03-16 01:25:48,250 - INFO - Validation Loss: 0.0079
+2026-03-16 01:25:56,255 - INFO - Epoch 2 | Batch 12400/15682 | Loss: 0.0081 | LR: 1.99e-04 | Time: 0.096s
+2026-03-16 01:26:05,892 - INFO - Epoch 2 | Batch 12500/15682 | Loss: 0.0073 | LR: 2.00e-04 | Time: 0.096s
+2026-03-16 01:26:15,535 - INFO - Epoch 2 | Batch 12600/15682 | Loss: 0.0088 | LR: 2.01e-04 | Time: 0.096s
+2026-03-16 01:26:25,173 - INFO - Epoch 2 | Batch 12700/15682 | Loss: 0.0084 | LR: 2.02e-04 | Time: 0.096s
+2026-03-16 01:26:34,825 - INFO - Epoch 2 | Batch 12800/15682 | Loss: 0.0070 | LR: 2.03e-04 | Time: 0.096s
+2026-03-16 01:27:03,409 - INFO - Validation Loss: 0.0079
+2026-03-16 01:27:11,416 - INFO - Epoch 2 | Batch 12900/15682 | Loss: 0.0083 | LR: 2.04e-04 | Time: 0.096s
+2026-03-16 01:27:21,053 - INFO - Epoch 2 | Batch 13000/15682 | Loss: 0.0079 | LR: 2.05e-04 | Time: 0.096s
+2026-03-16 01:27:30,697 - INFO - Epoch 2 | Batch 13100/15682 | Loss: 0.0084 | LR: 2.06e-04 | Time: 0.096s
+2026-03-16 01:27:40,335 - INFO - Epoch 2 | Batch 13200/15682 | Loss: 0.0083 | LR: 2.06e-04 | Time: 0.096s
+2026-03-16 01:27:49,979 - INFO - Epoch 2 | Batch 13300/15682 | Loss: 0.0080 | LR: 2.07e-04 | Time: 0.096s
+2026-03-16 01:28:18,565 - INFO - Validation Loss: 0.0079
+2026-03-16 01:28:19,465 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:28:27,490 - INFO - Epoch 2 | Batch 13400/15682 | Loss: 0.0092 | LR: 2.08e-04 | Time: 0.096s
+2026-03-16 01:28:37,131 - INFO - Epoch 2 | Batch 13500/15682 | Loss: 0.0072 | LR: 2.09e-04 | Time: 0.096s
+2026-03-16 01:28:46,779 - INFO - Epoch 2 | Batch 13600/15682 | Loss: 0.0072 | LR: 2.10e-04 | Time: 0.096s
+2026-03-16 01:28:56,420 - INFO - Epoch 2 | Batch 13700/15682 | Loss: 0.0085 | LR: 2.11e-04 | Time: 0.096s
+2026-03-16 01:29:06,068 - INFO - Epoch 2 | Batch 13800/15682 | Loss: 0.0068 | LR: 2.12e-04 | Time: 0.096s
+2026-03-16 01:29:34,662 - INFO - Validation Loss: 0.0079
+2026-03-16 01:29:42,664 - INFO - Epoch 2 | Batch 13900/15682 | Loss: 0.0067 | LR: 2.13e-04 | Time: 0.096s
+2026-03-16 01:29:52,301 - INFO - Epoch 2 | Batch 14000/15682 | Loss: 0.0076 | LR: 2.14e-04 | Time: 0.096s
+2026-03-16 01:30:01,960 - INFO - Epoch 2 | Batch 14100/15682 | Loss: 0.0075 | LR: 2.14e-04 | Time: 0.096s
+2026-03-16 01:30:11,598 - INFO - Epoch 2 | Batch 14200/15682 | Loss: 0.0077 | LR: 2.15e-04 | Time: 0.096s
+2026-03-16 01:30:21,238 - INFO - Epoch 2 | Batch 14300/15682 | Loss: 0.0072 | LR: 2.16e-04 | Time: 0.096s
+2026-03-16 01:30:49,821 - INFO - Validation Loss: 0.0078
+2026-03-16 01:30:50,724 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:30:58,734 - INFO - Epoch 2 | Batch 14400/15682 | Loss: 0.0083 | LR: 2.17e-04 | Time: 0.096s
+2026-03-16 01:31:08,378 - INFO - Epoch 2 | Batch 14500/15682 | Loss: 0.0090 | LR: 2.18e-04 | Time: 0.096s
+2026-03-16 01:31:18,019 - INFO - Epoch 2 | Batch 14600/15682 | Loss: 0.0079 | LR: 2.19e-04 | Time: 0.096s
+2026-03-16 01:31:27,668 - INFO - Epoch 2 | Batch 14700/15682 | Loss: 0.0072 | LR: 2.20e-04 | Time: 0.096s
+2026-03-16 01:31:37,310 - INFO - Epoch 2 | Batch 14800/15682 | Loss: 0.0088 | LR: 2.21e-04 | Time: 0.096s
+2026-03-16 01:32:05,901 - INFO - Validation Loss: 0.0078
+2026-03-16 01:32:06,747 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:32:14,764 - INFO - Epoch 2 | Batch 14900/15682 | Loss: 0.0074 | LR: 2.21e-04 | Time: 0.096s
+2026-03-16 01:32:24,419 - INFO - Epoch 2 | Batch 15000/15682 | Loss: 0.0075 | LR: 2.22e-04 | Time: 0.096s
+2026-03-16 01:32:34,070 - INFO - Epoch 2 | Batch 15100/15682 | Loss: 0.0075 | LR: 2.23e-04 | Time: 0.096s
+2026-03-16 01:32:43,730 - INFO - Epoch 2 | Batch 15200/15682 | Loss: 0.0076 | LR: 2.24e-04 | Time: 0.096s
+2026-03-16 01:32:53,388 - INFO - Epoch 2 | Batch 15300/15682 | Loss: 0.0086 | LR: 2.25e-04 | Time: 0.096s
+2026-03-16 01:33:21,978 - INFO - Validation Loss: 0.0078
+2026-03-16 01:33:22,872 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:33:30,887 - INFO - Epoch 2 | Batch 15400/15682 | Loss: 0.0085 | LR: 2.26e-04 | Time: 0.096s
+2026-03-16 01:33:40,532 - INFO - Epoch 2 | Batch 15500/15682 | Loss: 0.0079 | LR: 2.26e-04 | Time: 0.096s
+2026-03-16 01:33:50,184 - INFO - Epoch 2 | Batch 15600/15682 | Loss: 0.0078 | LR: 2.27e-04 | Time: 0.096s
+2026-03-16 01:34:25,004 - INFO - Epoch 2 completed | Train Loss: 0.0084 | Val Loss: 0.0079 | Time: 2387.46s
+2026-03-16 01:34:25,145 - INFO - Epoch 3 | Batch 0/15682 | Loss: 0.0092 | LR: 2.28e-04 | Time: 0.096s
+2026-03-16 01:34:34,803 - INFO - Epoch 3 | Batch 100/15682 | Loss: 0.0074 | LR: 2.29e-04 | Time: 0.096s
+2026-03-16 01:35:05,133 - INFO - Validation Loss: 0.0077
+2026-03-16 01:35:06,065 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:35:12,336 - INFO - Epoch 3 | Batch 200/15682 | Loss: 0.0065 | LR: 2.30e-04 | Time: 0.096s
+2026-03-16 01:35:21,983 - INFO - Epoch 3 | Batch 300/15682 | Loss: 0.0073 | LR: 2.30e-04 | Time: 0.096s
+2026-03-16 01:35:31,623 - INFO - Epoch 3 | Batch 400/15682 | Loss: 0.0074 | LR: 2.31e-04 | Time: 0.096s
+2026-03-16 01:35:41,265 - INFO - Epoch 3 | Batch 500/15682 | Loss: 0.0071 | LR: 2.32e-04 | Time: 0.096s
+2026-03-16 01:35:50,907 - INFO - Epoch 3 | Batch 600/15682 | Loss: 0.0078 | LR: 2.33e-04 | Time: 0.096s
+2026-03-16 01:36:21,237 - INFO - Validation Loss: 0.0077
+2026-03-16 01:36:22,041 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:36:28,323 - INFO - Epoch 3 | Batch 700/15682 | Loss: 0.0065 | LR: 2.34e-04 | Time: 0.096s
+2026-03-16 01:36:37,974 - INFO - Epoch 3 | Batch 800/15682 | Loss: 0.0075 | LR: 2.35e-04 | Time: 0.096s
+2026-03-16 01:36:47,624 - INFO - Epoch 3 | Batch 900/15682 | Loss: 0.0084 | LR: 2.35e-04 | Time: 0.096s
+2026-03-16 01:36:57,268 - INFO - Epoch 3 | Batch 1000/15682 | Loss: 0.0073 | LR: 2.36e-04 | Time: 0.096s
+2026-03-16 01:37:06,915 - INFO - Epoch 3 | Batch 1100/15682 | Loss: 0.0064 | LR: 2.37e-04 | Time: 0.096s
+2026-03-16 01:37:37,247 - INFO - Validation Loss: 0.0076
+2026-03-16 01:37:38,131 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:37:44,409 - INFO - Epoch 3 | Batch 1200/15682 | Loss: 0.0090 | LR: 2.38e-04 | Time: 0.096s
+2026-03-16 01:37:54,052 - INFO - Epoch 3 | Batch 1300/15682 | Loss: 0.0076 | LR: 2.39e-04 | Time: 0.096s
+2026-03-16 01:38:03,699 - INFO - Epoch 3 | Batch 1400/15682 | Loss: 0.0091 | LR: 2.39e-04 | Time: 0.096s
+2026-03-16 01:38:13,348 - INFO - Epoch 3 | Batch 1500/15682 | Loss: 0.0057 | LR: 2.40e-04 | Time: 0.096s
+2026-03-16 01:38:22,999 - INFO - Epoch 3 | Batch 1600/15682 | Loss: 0.0086 | LR: 2.41e-04 | Time: 0.096s
+2026-03-16 01:38:53,332 - INFO - Validation Loss: 0.0078
+2026-03-16 01:38:59,605 - INFO - Epoch 3 | Batch 1700/15682 | Loss: 0.0067 | LR: 2.42e-04 | Time: 0.096s
+2026-03-16 01:39:09,252 - INFO - Epoch 3 | Batch 1800/15682 | Loss: 0.0066 | LR: 2.42e-04 | Time: 0.096s
+2026-03-16 01:39:18,899 - INFO - Epoch 3 | Batch 1900/15682 | Loss: 0.0076 | LR: 2.43e-04 | Time: 0.096s
+2026-03-16 01:39:28,536 - INFO - Epoch 3 | Batch 2000/15682 | Loss: 0.0083 | LR: 2.44e-04 | Time: 0.096s
+2026-03-16 01:39:38,186 - INFO - Epoch 3 | Batch 2100/15682 | Loss: 0.0081 | LR: 2.45e-04 | Time: 0.096s
+2026-03-16 01:40:08,530 - INFO - Validation Loss: 0.0079
+2026-03-16 01:40:14,803 - INFO - Epoch 3 | Batch 2200/15682 | Loss: 0.0081 | LR: 2.45e-04 | Time: 0.096s
+2026-03-16 01:40:24,449 - INFO - Epoch 3 | Batch 2300/15682 | Loss: 0.0071 | LR: 2.46e-04 | Time: 0.096s
+2026-03-16 01:40:34,101 - INFO - Epoch 3 | Batch 2400/15682 | Loss: 0.0075 | LR: 2.47e-04 | Time: 0.096s
+2026-03-16 01:40:43,747 - INFO - Epoch 3 | Batch 2500/15682 | Loss: 0.0083 | LR: 2.48e-04 | Time: 0.096s
+2026-03-16 01:40:53,396 - INFO - Epoch 3 | Batch 2600/15682 | Loss: 0.0080 | LR: 2.48e-04 | Time: 0.096s
+2026-03-16 01:41:23,733 - INFO - Validation Loss: 0.0077
+2026-03-16 01:41:30,007 - INFO - Epoch 3 | Batch 2700/15682 | Loss: 0.0071 | LR: 2.49e-04 | Time: 0.096s
+2026-03-16 01:41:39,660 - INFO - Epoch 3 | Batch 2800/15682 | Loss: 0.0088 | LR: 2.50e-04 | Time: 0.096s
+2026-03-16 01:41:49,311 - INFO - Epoch 3 | Batch 2900/15682 | Loss: 0.0090 | LR: 2.51e-04 | Time: 0.096s
+2026-03-16 01:41:58,959 - INFO - Epoch 3 | Batch 3000/15682 | Loss: 0.0081 | LR: 2.51e-04 | Time: 0.096s
+2026-03-16 01:42:08,608 - INFO - Epoch 3 | Batch 3100/15682 | Loss: 0.0077 | LR: 2.52e-04 | Time: 0.096s
+2026-03-16 01:42:38,998 - INFO - Validation Loss: 0.0076
+2026-03-16 01:42:45,272 - INFO - Epoch 3 | Batch 3200/15682 | Loss: 0.0082 | LR: 2.53e-04 | Time: 0.096s
+2026-03-16 01:42:54,924 - INFO - Epoch 3 | Batch 3300/15682 | Loss: 0.0076 | LR: 2.54e-04 | Time: 0.096s
+2026-03-16 01:43:04,576 - INFO - Epoch 3 | Batch 3400/15682 | Loss: 0.0073 | LR: 2.54e-04 | Time: 0.096s
+2026-03-16 01:43:14,228 - INFO - Epoch 3 | Batch 3500/15682 | Loss: 0.0075 | LR: 2.55e-04 | Time: 0.096s
+2026-03-16 01:43:23,874 - INFO - Epoch 3 | Batch 3600/15682 | Loss: 0.0078 | LR: 2.56e-04 | Time: 0.096s
+2026-03-16 01:43:54,219 - INFO - Validation Loss: 0.0076
+2026-03-16 01:44:00,497 - INFO - Epoch 3 | Batch 3700/15682 | Loss: 0.0075 | LR: 2.56e-04 | Time: 0.096s
+2026-03-16 01:44:10,165 - INFO - Epoch 3 | Batch 3800/15682 | Loss: 0.0086 | LR: 2.57e-04 | Time: 0.096s
+2026-03-16 01:44:19,825 - INFO - Epoch 3 | Batch 3900/15682 | Loss: 0.0075 | LR: 2.58e-04 | Time: 0.096s
+2026-03-16 01:44:29,477 - INFO - Epoch 3 | Batch 4000/15682 | Loss: 0.0075 | LR: 2.58e-04 | Time: 0.096s
+2026-03-16 01:44:39,132 - INFO - Epoch 3 | Batch 4100/15682 | Loss: 0.0082 | LR: 2.59e-04 | Time: 0.096s
+2026-03-16 01:45:09,477 - INFO - Validation Loss: 0.0076
+2026-03-16 01:45:15,751 - INFO - Epoch 3 | Batch 4200/15682 | Loss: 0.0074 | LR: 2.60e-04 | Time: 0.096s
+2026-03-16 01:45:25,396 - INFO - Epoch 3 | Batch 4300/15682 | Loss: 0.0068 | LR: 2.60e-04 | Time: 0.096s
+2026-03-16 01:45:35,044 - INFO - Epoch 3 | Batch 4400/15682 | Loss: 0.0079 | LR: 2.61e-04 | Time: 0.096s
+2026-03-16 01:45:44,688 - INFO - Epoch 3 | Batch 4500/15682 | Loss: 0.0069 | LR: 2.62e-04 | Time: 0.096s
+2026-03-16 01:45:54,338 - INFO - Epoch 3 | Batch 4600/15682 | Loss: 0.0094 | LR: 2.62e-04 | Time: 0.096s
+2026-03-16 01:46:24,704 - INFO - Validation Loss: 0.0076
+2026-03-16 01:46:30,985 - INFO - Epoch 3 | Batch 4700/15682 | Loss: 0.0074 | LR: 2.63e-04 | Time: 0.096s
+2026-03-16 01:46:40,634 - INFO - Epoch 3 | Batch 4800/15682 | Loss: 0.0068 | LR: 2.64e-04 | Time: 0.096s
+2026-03-16 01:46:50,284 - INFO - Epoch 3 | Batch 4900/15682 | Loss: 0.0075 | LR: 2.64e-04 | Time: 0.096s
+2026-03-16 01:46:59,929 - INFO - Epoch 3 | Batch 5000/15682 | Loss: 0.0078 | LR: 2.65e-04 | Time: 0.096s
+2026-03-16 01:47:09,580 - INFO - Epoch 3 | Batch 5100/15682 | Loss: 0.0076 | LR: 2.66e-04 | Time: 0.096s
+2026-03-16 01:47:39,941 - INFO - Validation Loss: 0.0076
+2026-03-16 01:47:40,817 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:47:47,099 - INFO - Epoch 3 | Batch 5200/15682 | Loss: 0.0075 | LR: 2.66e-04 | Time: 0.096s
+2026-03-16 01:47:56,746 - INFO - Epoch 3 | Batch 5300/15682 | Loss: 0.0069 | LR: 2.67e-04 | Time: 0.096s
+2026-03-16 01:48:06,396 - INFO - Epoch 3 | Batch 5400/15682 | Loss: 0.0077 | LR: 2.67e-04 | Time: 0.096s
+2026-03-16 01:48:16,047 - INFO - Epoch 3 | Batch 5500/15682 | Loss: 0.0085 | LR: 2.68e-04 | Time: 0.096s
+2026-03-16 01:48:25,690 - INFO - Epoch 3 | Batch 5600/15682 | Loss: 0.0084 | LR: 2.69e-04 | Time: 0.096s
+2026-03-16 01:48:56,010 - INFO - Validation Loss: 0.0076
+2026-03-16 01:49:02,282 - INFO - Epoch 3 | Batch 5700/15682 | Loss: 0.0072 | LR: 2.69e-04 | Time: 0.096s
+2026-03-16 01:49:11,929 - INFO - Epoch 3 | Batch 5800/15682 | Loss: 0.0082 | LR: 2.70e-04 | Time: 0.096s
+2026-03-16 01:49:21,570 - INFO - Epoch 3 | Batch 5900/15682 | Loss: 0.0068 | LR: 2.70e-04 | Time: 0.096s
+2026-03-16 01:49:31,215 - INFO - Epoch 3 | Batch 6000/15682 | Loss: 0.0077 | LR: 2.71e-04 | Time: 0.096s
+2026-03-16 01:49:40,853 - INFO - Epoch 3 | Batch 6100/15682 | Loss: 0.0084 | LR: 2.72e-04 | Time: 0.096s
+2026-03-16 01:50:11,197 - INFO - Validation Loss: 0.0075
+2026-03-16 01:50:12,014 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:50:18,295 - INFO - Epoch 3 | Batch 6200/15682 | Loss: 0.0086 | LR: 2.72e-04 | Time: 0.096s
+2026-03-16 01:50:27,953 - INFO - Epoch 3 | Batch 6300/15682 | Loss: 0.0077 | LR: 2.73e-04 | Time: 0.097s
+2026-03-16 01:50:37,598 - INFO - Epoch 3 | Batch 6400/15682 | Loss: 0.0074 | LR: 2.73e-04 | Time: 0.096s
+2026-03-16 01:50:47,249 - INFO - Epoch 3 | Batch 6500/15682 | Loss: 0.0071 | LR: 2.74e-04 | Time: 0.096s
+2026-03-16 01:50:56,899 - INFO - Epoch 3 | Batch 6600/15682 | Loss: 0.0083 | LR: 2.74e-04 | Time: 0.096s
+2026-03-16 01:51:27,231 - INFO - Validation Loss: 0.0075
+2026-03-16 01:51:33,501 - INFO - Epoch 3 | Batch 6700/15682 | Loss: 0.0073 | LR: 2.75e-04 | Time: 0.096s
+2026-03-16 01:51:43,142 - INFO - Epoch 3 | Batch 6800/15682 | Loss: 0.0072 | LR: 2.75e-04 | Time: 0.096s
+2026-03-16 01:51:52,787 - INFO - Epoch 3 | Batch 6900/15682 | Loss: 0.0073 | LR: 2.76e-04 | Time: 0.096s
+2026-03-16 01:52:02,428 - INFO - Epoch 3 | Batch 7000/15682 | Loss: 0.0079 | LR: 2.76e-04 | Time: 0.096s
+2026-03-16 01:52:12,080 - INFO - Epoch 3 | Batch 7100/15682 | Loss: 0.0071 | LR: 2.77e-04 | Time: 0.096s
+2026-03-16 01:52:42,425 - INFO - Validation Loss: 0.0075
+2026-03-16 01:52:43,337 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:52:49,611 - INFO - Epoch 3 | Batch 7200/15682 | Loss: 0.0070 | LR: 2.78e-04 | Time: 0.096s
+2026-03-16 01:52:59,246 - INFO - Epoch 3 | Batch 7300/15682 | Loss: 0.0058 | LR: 2.78e-04 | Time: 0.096s
+2026-03-16 01:53:08,883 - INFO - Epoch 3 | Batch 7400/15682 | Loss: 0.0064 | LR: 2.79e-04 | Time: 0.096s
+2026-03-16 01:53:18,519 - INFO - Epoch 3 | Batch 7500/15682 | Loss: 0.0081 | LR: 2.79e-04 | Time: 0.096s
+2026-03-16 01:53:28,157 - INFO - Epoch 3 | Batch 7600/15682 | Loss: 0.0075 | LR: 2.80e-04 | Time: 0.096s
+2026-03-16 01:53:58,451 - INFO - Validation Loss: 0.0075
+2026-03-16 01:54:04,715 - INFO - Epoch 3 | Batch 7700/15682 | Loss: 0.0080 | LR: 2.80e-04 | Time: 0.096s
+2026-03-16 01:54:14,356 - INFO - Epoch 3 | Batch 7800/15682 | Loss: 0.0076 | LR: 2.81e-04 | Time: 0.096s
+2026-03-16 01:54:23,999 - INFO - Epoch 3 | Batch 7900/15682 | Loss: 0.0065 | LR: 2.81e-04 | Time: 0.096s
+2026-03-16 01:54:33,639 - INFO - Epoch 3 | Batch 8000/15682 | Loss: 0.0077 | LR: 2.81e-04 | Time: 0.096s
+2026-03-16 01:54:43,282 - INFO - Epoch 3 | Batch 8100/15682 | Loss: 0.0067 | LR: 2.82e-04 | Time: 0.096s
+2026-03-16 01:55:13,586 - INFO - Validation Loss: 0.0076
+2026-03-16 01:55:19,852 - INFO - Epoch 3 | Batch 8200/15682 | Loss: 0.0073 | LR: 2.82e-04 | Time: 0.096s
+2026-03-16 01:55:29,498 - INFO - Epoch 3 | Batch 8300/15682 | Loss: 0.0071 | LR: 2.83e-04 | Time: 0.096s
+2026-03-16 01:55:39,134 - INFO - Epoch 3 | Batch 8400/15682 | Loss: 0.0072 | LR: 2.83e-04 | Time: 0.096s
+2026-03-16 01:55:48,776 - INFO - Epoch 3 | Batch 8500/15682 | Loss: 0.0077 | LR: 2.84e-04 | Time: 0.096s
+2026-03-16 01:55:58,413 - INFO - Epoch 3 | Batch 8600/15682 | Loss: 0.0063 | LR: 2.84e-04 | Time: 0.096s
+2026-03-16 01:56:28,761 - INFO - Validation Loss: 0.0074
+2026-03-16 01:56:29,674 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:56:35,956 - INFO - Epoch 3 | Batch 8700/15682 | Loss: 0.0078 | LR: 2.85e-04 | Time: 0.096s
+2026-03-16 01:56:45,601 - INFO - Epoch 3 | Batch 8800/15682 | Loss: 0.0072 | LR: 2.85e-04 | Time: 0.096s
+2026-03-16 01:56:55,245 - INFO - Epoch 3 | Batch 8900/15682 | Loss: 0.0077 | LR: 2.85e-04 | Time: 0.096s
+2026-03-16 01:57:04,890 - INFO - Epoch 3 | Batch 9000/15682 | Loss: 0.0080 | LR: 2.86e-04 | Time: 0.096s
+2026-03-16 01:57:14,537 - INFO - Epoch 3 | Batch 9100/15682 | Loss: 0.0072 | LR: 2.86e-04 | Time: 0.096s
+2026-03-16 01:57:44,861 - INFO - Validation Loss: 0.0073
+2026-03-16 01:57:45,763 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 01:57:52,035 - INFO - Epoch 3 | Batch 9200/15682 | Loss: 0.0074 | LR: 2.87e-04 | Time: 0.096s
+2026-03-16 01:58:01,687 - INFO - Epoch 3 | Batch 9300/15682 | Loss: 0.0063 | LR: 2.87e-04 | Time: 0.096s
+2026-03-16 01:58:11,331 - INFO - Epoch 3 | Batch 9400/15682 | Loss: 0.0076 | LR: 2.88e-04 | Time: 0.096s
+2026-03-16 01:58:20,966 - INFO - Epoch 3 | Batch 9500/15682 | Loss: 0.0070 | LR: 2.88e-04 | Time: 0.096s
+2026-03-16 01:58:30,607 - INFO - Epoch 3 | Batch 9600/15682 | Loss: 0.0080 | LR: 2.88e-04 | Time: 0.096s
+2026-03-16 01:59:00,941 - INFO - Validation Loss: 0.0075
+2026-03-16 01:59:07,211 - INFO - Epoch 3 | Batch 9700/15682 | Loss: 0.0078 | LR: 2.89e-04 | Time: 0.096s
+2026-03-16 01:59:16,852 - INFO - Epoch 3 | Batch 9800/15682 | Loss: 0.0068 | LR: 2.89e-04 | Time: 0.096s
+2026-03-16 01:59:26,500 - INFO - Epoch 3 | Batch 9900/15682 | Loss: 0.0062 | LR: 2.89e-04 | Time: 0.096s
+2026-03-16 01:59:36,136 - INFO - Epoch 3 | Batch 10000/15682 | Loss: 0.0077 | LR: 2.90e-04 | Time: 0.096s
+2026-03-16 01:59:45,788 - INFO - Epoch 3 | Batch 10100/15682 | Loss: 0.0061 | LR: 2.90e-04 | Time: 0.096s
+2026-03-16 02:00:16,119 - INFO - Validation Loss: 0.0073
+2026-03-16 02:00:22,384 - INFO - Epoch 3 | Batch 10200/15682 | Loss: 0.0066 | LR: 2.90e-04 | Time: 0.096s
+2026-03-16 02:00:32,019 - INFO - Epoch 3 | Batch 10300/15682 | Loss: 0.0074 | LR: 2.91e-04 | Time: 0.096s
+2026-03-16 02:00:41,683 - INFO - Epoch 3 | Batch 10400/15682 | Loss: 0.0068 | LR: 2.91e-04 | Time: 0.095s
+2026-03-16 02:00:51,318 - INFO - Epoch 3 | Batch 10500/15682 | Loss: 0.0063 | LR: 2.91e-04 | Time: 0.096s
+2026-03-16 02:01:00,949 - INFO - Epoch 3 | Batch 10600/15682 | Loss: 0.0088 | LR: 2.92e-04 | Time: 0.095s
+2026-03-16 02:01:31,229 - INFO - Validation Loss: 0.0074
+2026-03-16 02:01:37,486 - INFO - Epoch 3 | Batch 10700/15682 | Loss: 0.0083 | LR: 2.92e-04 | Time: 0.096s
+2026-03-16 02:01:47,122 - INFO - Epoch 3 | Batch 10800/15682 | Loss: 0.0061 | LR: 2.92e-04 | Time: 0.096s
+2026-03-16 02:01:56,753 - INFO - Epoch 3 | Batch 10900/15682 | Loss: 0.0072 | LR: 2.93e-04 | Time: 0.096s
+2026-03-16 02:02:06,396 - INFO - Epoch 3 | Batch 11000/15682 | Loss: 0.0072 | LR: 2.93e-04 | Time: 0.096s
+2026-03-16 02:02:16,032 - INFO - Epoch 3 | Batch 11100/15682 | Loss: 0.0082 | LR: 2.93e-04 | Time: 0.096s
+2026-03-16 02:02:46,369 - INFO - Validation Loss: 0.0075
+2026-03-16 02:02:52,638 - INFO - Epoch 3 | Batch 11200/15682 | Loss: 0.0077 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:03:02,279 - INFO - Epoch 3 | Batch 11300/15682 | Loss: 0.0059 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:03:11,916 - INFO - Epoch 3 | Batch 11400/15682 | Loss: 0.0073 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:03:21,558 - INFO - Epoch 3 | Batch 11500/15682 | Loss: 0.0056 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:03:31,199 - INFO - Epoch 3 | Batch 11600/15682 | Loss: 0.0076 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:04:01,511 - INFO - Validation Loss: 0.0073
+2026-03-16 02:04:07,787 - INFO - Epoch 3 | Batch 11700/15682 | Loss: 0.0071 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:04:17,433 - INFO - Epoch 3 | Batch 11800/15682 | Loss: 0.0065 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:04:27,080 - INFO - Epoch 3 | Batch 11900/15682 | Loss: 0.0084 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:04:36,719 - INFO - Epoch 3 | Batch 12000/15682 | Loss: 0.0077 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:04:46,364 - INFO - Epoch 3 | Batch 12100/15682 | Loss: 0.0057 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:05:16,664 - INFO - Validation Loss: 0.0073
+2026-03-16 02:05:17,583 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:05:23,860 - INFO - Epoch 3 | Batch 12200/15682 | Loss: 0.0069 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:05:33,501 - INFO - Epoch 3 | Batch 12300/15682 | Loss: 0.0073 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:05:43,147 - INFO - Epoch 3 | Batch 12400/15682 | Loss: 0.0069 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:05:52,787 - INFO - Epoch 3 | Batch 12500/15682 | Loss: 0.0076 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:06:02,442 - INFO - Epoch 3 | Batch 12600/15682 | Loss: 0.0083 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:06:32,807 - INFO - Validation Loss: 0.0073
+2026-03-16 02:06:33,711 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:06:39,985 - INFO - Epoch 3 | Batch 12700/15682 | Loss: 0.0077 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:06:49,618 - INFO - Epoch 3 | Batch 12800/15682 | Loss: 0.0074 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:06:59,261 - INFO - Epoch 3 | Batch 12900/15682 | Loss: 0.0073 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:07:08,901 - INFO - Epoch 3 | Batch 13000/15682 | Loss: 0.0074 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:07:18,541 - INFO - Epoch 3 | Batch 13100/15682 | Loss: 0.0067 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:07:48,865 - INFO - Validation Loss: 0.0073
+2026-03-16 02:07:49,747 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:07:56,026 - INFO - Epoch 3 | Batch 13200/15682 | Loss: 0.0074 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:08:05,668 - INFO - Epoch 3 | Batch 13300/15682 | Loss: 0.0069 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:08:15,306 - INFO - Epoch 3 | Batch 13400/15682 | Loss: 0.0070 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:08:24,956 - INFO - Epoch 3 | Batch 13500/15682 | Loss: 0.0065 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:08:34,600 - INFO - Epoch 3 | Batch 13600/15682 | Loss: 0.0079 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:09:04,906 - INFO - Validation Loss: 0.0072
+2026-03-16 02:09:05,816 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:09:12,087 - INFO - Epoch 3 | Batch 13700/15682 | Loss: 0.0085 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:09:21,732 - INFO - Epoch 3 | Batch 13800/15682 | Loss: 0.0068 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:09:31,373 - INFO - Epoch 3 | Batch 13900/15682 | Loss: 0.0067 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:09:41,020 - INFO - Epoch 3 | Batch 14000/15682 | Loss: 0.0081 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:09:50,660 - INFO - Epoch 3 | Batch 14100/15682 | Loss: 0.0065 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:10:21,004 - INFO - Validation Loss: 0.0073
+2026-03-16 02:10:27,274 - INFO - Epoch 3 | Batch 14200/15682 | Loss: 0.0070 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:10:36,928 - INFO - Epoch 3 | Batch 14300/15682 | Loss: 0.0081 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:10:46,566 - INFO - Epoch 3 | Batch 14400/15682 | Loss: 0.0080 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:10:56,212 - INFO - Epoch 3 | Batch 14500/15682 | Loss: 0.0069 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:11:05,854 - INFO - Epoch 3 | Batch 14600/15682 | Loss: 0.0066 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:11:36,184 - INFO - Validation Loss: 0.0073
+2026-03-16 02:11:42,459 - INFO - Epoch 3 | Batch 14700/15682 | Loss: 0.0070 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:11:52,105 - INFO - Epoch 3 | Batch 14800/15682 | Loss: 0.0064 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:12:01,759 - INFO - Epoch 3 | Batch 14900/15682 | Loss: 0.0078 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:12:11,406 - INFO - Epoch 3 | Batch 15000/15682 | Loss: 0.0068 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:12:21,051 - INFO - Epoch 3 | Batch 15100/15682 | Loss: 0.0072 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:12:51,371 - INFO - Validation Loss: 0.0072
+2026-03-16 02:12:52,150 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:12:58,432 - INFO - Epoch 3 | Batch 15200/15682 | Loss: 0.0077 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:13:08,078 - INFO - Epoch 3 | Batch 15300/15682 | Loss: 0.0067 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:13:17,732 - INFO - Epoch 3 | Batch 15400/15682 | Loss: 0.0065 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:13:27,369 - INFO - Epoch 3 | Batch 15500/15682 | Loss: 0.0069 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:13:37,019 - INFO - Epoch 3 | Batch 15600/15682 | Loss: 0.0070 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:14:07,359 - INFO - Validation Loss: 0.0072
+2026-03-16 02:14:38,793 - INFO - Epoch 3 completed | Train Loss: 0.0074 | Val Loss: 0.0072 | Time: 2413.79s
+2026-03-16 02:14:38,935 - INFO - Epoch 4 | Batch 0/15682 | Loss: 0.0070 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:14:48,601 - INFO - Epoch 4 | Batch 100/15682 | Loss: 0.0067 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:14:58,240 - INFO - Epoch 4 | Batch 200/15682 | Loss: 0.0063 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:15:07,878 - INFO - Epoch 4 | Batch 300/15682 | Loss: 0.0069 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:15:17,514 - INFO - Epoch 4 | Batch 400/15682 | Loss: 0.0078 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:15:49,584 - INFO - Validation Loss: 0.0072
+2026-03-16 02:15:54,137 - INFO - Epoch 4 | Batch 500/15682 | Loss: 0.0080 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:16:03,819 - INFO - Epoch 4 | Batch 600/15682 | Loss: 0.0070 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:16:13,492 - INFO - Epoch 4 | Batch 700/15682 | Loss: 0.0068 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:16:23,176 - INFO - Epoch 4 | Batch 800/15682 | Loss: 0.0073 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:16:32,822 - INFO - Epoch 4 | Batch 900/15682 | Loss: 0.0081 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:17:04,933 - INFO - Validation Loss: 0.0072
+2026-03-16 02:17:09,478 - INFO - Epoch 4 | Batch 1000/15682 | Loss: 0.0072 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:17:19,113 - INFO - Epoch 4 | Batch 1100/15682 | Loss: 0.0060 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:17:28,752 - INFO - Epoch 4 | Batch 1200/15682 | Loss: 0.0066 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:17:38,390 - INFO - Epoch 4 | Batch 1300/15682 | Loss: 0.0077 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:17:48,020 - INFO - Epoch 4 | Batch 1400/15682 | Loss: 0.0058 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:18:20,038 - INFO - Validation Loss: 0.0072
+2026-03-16 02:18:24,567 - INFO - Epoch 4 | Batch 1500/15682 | Loss: 0.0074 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:18:34,207 - INFO - Epoch 4 | Batch 1600/15682 | Loss: 0.0083 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:18:43,847 - INFO - Epoch 4 | Batch 1700/15682 | Loss: 0.0070 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:18:53,489 - INFO - Epoch 4 | Batch 1800/15682 | Loss: 0.0079 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:19:03,128 - INFO - Epoch 4 | Batch 1900/15682 | Loss: 0.0075 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:19:35,181 - INFO - Validation Loss: 0.0072
+2026-03-16 02:19:36,093 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:19:40,636 - INFO - Epoch 4 | Batch 2000/15682 | Loss: 0.0076 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:19:50,282 - INFO - Epoch 4 | Batch 2100/15682 | Loss: 0.0062 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:19:59,926 - INFO - Epoch 4 | Batch 2200/15682 | Loss: 0.0070 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:20:09,568 - INFO - Epoch 4 | Batch 2300/15682 | Loss: 0.0078 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:20:19,216 - INFO - Epoch 4 | Batch 2400/15682 | Loss: 0.0067 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:20:51,284 - INFO - Validation Loss: 0.0072
+2026-03-16 02:20:55,825 - INFO - Epoch 4 | Batch 2500/15682 | Loss: 0.0057 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:21:05,469 - INFO - Epoch 4 | Batch 2600/15682 | Loss: 0.0075 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:21:15,115 - INFO - Epoch 4 | Batch 2700/15682 | Loss: 0.0066 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:21:24,758 - INFO - Epoch 4 | Batch 2800/15682 | Loss: 0.0076 | LR: 3.00e-04 | Time: 0.096s
+2026-03-16 02:21:34,402 - INFO - Epoch 4 | Batch 2900/15682 | Loss: 0.0073 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:22:06,441 - INFO - Validation Loss: 0.0072
+2026-03-16 02:22:10,977 - INFO - Epoch 4 | Batch 3000/15682 | Loss: 0.0065 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:22:20,618 - INFO - Epoch 4 | Batch 3100/15682 | Loss: 0.0076 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:22:30,266 - INFO - Epoch 4 | Batch 3200/15682 | Loss: 0.0070 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:22:39,907 - INFO - Epoch 4 | Batch 3300/15682 | Loss: 0.0082 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:22:49,557 - INFO - Epoch 4 | Batch 3400/15682 | Loss: 0.0069 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:23:21,612 - INFO - Validation Loss: 0.0071
+2026-03-16 02:23:22,508 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:23:27,044 - INFO - Epoch 4 | Batch 3500/15682 | Loss: 0.0064 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:23:36,686 - INFO - Epoch 4 | Batch 3600/15682 | Loss: 0.0071 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:23:46,319 - INFO - Epoch 4 | Batch 3700/15682 | Loss: 0.0053 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:23:55,965 - INFO - Epoch 4 | Batch 3800/15682 | Loss: 0.0059 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:24:05,612 - INFO - Epoch 4 | Batch 3900/15682 | Loss: 0.0063 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:24:37,687 - INFO - Validation Loss: 0.0072
+2026-03-16 02:24:42,219 - INFO - Epoch 4 | Batch 4000/15682 | Loss: 0.0067 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:24:51,866 - INFO - Epoch 4 | Batch 4100/15682 | Loss: 0.0083 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:25:01,519 - INFO - Epoch 4 | Batch 4200/15682 | Loss: 0.0074 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:25:11,173 - INFO - Epoch 4 | Batch 4300/15682 | Loss: 0.0073 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:25:20,815 - INFO - Epoch 4 | Batch 4400/15682 | Loss: 0.0063 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:25:52,882 - INFO - Validation Loss: 0.0071
+2026-03-16 02:25:53,781 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:25:58,318 - INFO - Epoch 4 | Batch 4500/15682 | Loss: 0.0065 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:26:07,958 - INFO - Epoch 4 | Batch 4600/15682 | Loss: 0.0077 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:26:17,591 - INFO - Epoch 4 | Batch 4700/15682 | Loss: 0.0069 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:26:27,230 - INFO - Epoch 4 | Batch 4800/15682 | Loss: 0.0077 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:26:36,875 - INFO - Epoch 4 | Batch 4900/15682 | Loss: 0.0080 | LR: 2.99e-04 | Time: 0.096s
+2026-03-16 02:27:08,941 - INFO - Validation Loss: 0.0071
+2026-03-16 02:27:09,865 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:27:14,401 - INFO - Epoch 4 | Batch 5000/15682 | Loss: 0.0069 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:27:24,034 - INFO - Epoch 4 | Batch 5100/15682 | Loss: 0.0061 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:27:33,664 - INFO - Epoch 4 | Batch 5200/15682 | Loss: 0.0066 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:27:43,302 - INFO - Epoch 4 | Batch 5300/15682 | Loss: 0.0081 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:27:52,932 - INFO - Epoch 4 | Batch 5400/15682 | Loss: 0.0082 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:28:24,952 - INFO - Validation Loss: 0.0071
+2026-03-16 02:28:29,486 - INFO - Epoch 4 | Batch 5500/15682 | Loss: 0.0055 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:28:39,161 - INFO - Epoch 4 | Batch 5600/15682 | Loss: 0.0072 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:28:48,814 - INFO - Epoch 4 | Batch 5700/15682 | Loss: 0.0080 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:28:58,459 - INFO - Epoch 4 | Batch 5800/15682 | Loss: 0.0067 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:29:08,090 - INFO - Epoch 4 | Batch 5900/15682 | Loss: 0.0069 | LR: 2.98e-04 | Time: 0.095s
+2026-03-16 02:29:40,142 - INFO - Validation Loss: 0.0072
+2026-03-16 02:29:44,674 - INFO - Epoch 4 | Batch 6000/15682 | Loss: 0.0067 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:29:54,305 - INFO - Epoch 4 | Batch 6100/15682 | Loss: 0.0067 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:30:03,937 - INFO - Epoch 4 | Batch 6200/15682 | Loss: 0.0053 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:30:13,569 - INFO - Epoch 4 | Batch 6300/15682 | Loss: 0.0057 | LR: 2.98e-04 | Time: 0.096s
+2026-03-16 02:30:23,202 - INFO - Epoch 4 | Batch 6400/15682 | Loss: 0.0074 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:30:55,252 - INFO - Validation Loss: 0.0070
+2026-03-16 02:30:56,154 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:31:00,698 - INFO - Epoch 4 | Batch 6500/15682 | Loss: 0.0058 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:31:10,345 - INFO - Epoch 4 | Batch 6600/15682 | Loss: 0.0065 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:31:19,988 - INFO - Epoch 4 | Batch 6700/15682 | Loss: 0.0061 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:31:29,632 - INFO - Epoch 4 | Batch 6800/15682 | Loss: 0.0073 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:31:39,268 - INFO - Epoch 4 | Batch 6900/15682 | Loss: 0.0058 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:32:11,312 - INFO - Validation Loss: 0.0070
+2026-03-16 02:32:12,107 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:32:16,644 - INFO - Epoch 4 | Batch 7000/15682 | Loss: 0.0063 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:32:26,287 - INFO - Epoch 4 | Batch 7100/15682 | Loss: 0.0074 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:32:35,935 - INFO - Epoch 4 | Batch 7200/15682 | Loss: 0.0063 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:32:45,575 - INFO - Epoch 4 | Batch 7300/15682 | Loss: 0.0067 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:32:55,217 - INFO - Epoch 4 | Batch 7400/15682 | Loss: 0.0072 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:33:27,259 - INFO - Validation Loss: 0.0071
+2026-03-16 02:33:31,793 - INFO - Epoch 4 | Batch 7500/15682 | Loss: 0.0056 | LR: 2.97e-04 | Time: 0.096s
+2026-03-16 02:33:41,430 - INFO - Epoch 4 | Batch 7600/15682 | Loss: 0.0048 | LR: 2.96e-04 | Time: 0.095s
+2026-03-16 02:33:51,070 - INFO - Epoch 4 | Batch 7700/15682 | Loss: 0.0075 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:34:00,716 - INFO - Epoch 4 | Batch 7800/15682 | Loss: 0.0072 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:34:10,365 - INFO - Epoch 4 | Batch 7900/15682 | Loss: 0.0071 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:34:42,453 - INFO - Validation Loss: 0.0070
+2026-03-16 02:34:43,346 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:34:47,882 - INFO - Epoch 4 | Batch 8000/15682 | Loss: 0.0064 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:34:57,522 - INFO - Epoch 4 | Batch 8100/15682 | Loss: 0.0062 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:35:07,162 - INFO - Epoch 4 | Batch 8200/15682 | Loss: 0.0063 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:35:16,805 - INFO - Epoch 4 | Batch 8300/15682 | Loss: 0.0070 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:35:26,436 - INFO - Epoch 4 | Batch 8400/15682 | Loss: 0.0075 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:35:58,461 - INFO - Validation Loss: 0.0069
+2026-03-16 02:35:59,367 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:36:03,908 - INFO - Epoch 4 | Batch 8500/15682 | Loss: 0.0067 | LR: 2.96e-04 | Time: 0.096s
+2026-03-16 02:36:13,549 - INFO - Epoch 4 | Batch 8600/15682 | Loss: 0.0070 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:36:23,182 - INFO - Epoch 4 | Batch 8700/15682 | Loss: 0.0063 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:36:32,817 - INFO - Epoch 4 | Batch 8800/15682 | Loss: 0.0073 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:36:42,461 - INFO - Epoch 4 | Batch 8900/15682 | Loss: 0.0082 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:37:14,507 - INFO - Validation Loss: 0.0069
+2026-03-16 02:37:15,417 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:37:19,951 - INFO - Epoch 4 | Batch 9000/15682 | Loss: 0.0079 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:37:29,591 - INFO - Epoch 4 | Batch 9100/15682 | Loss: 0.0076 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:37:39,227 - INFO - Epoch 4 | Batch 9200/15682 | Loss: 0.0059 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:37:48,869 - INFO - Epoch 4 | Batch 9300/15682 | Loss: 0.0065 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:37:58,507 - INFO - Epoch 4 | Batch 9400/15682 | Loss: 0.0077 | LR: 2.95e-04 | Time: 0.096s
+2026-03-16 02:38:30,547 - INFO - Validation Loss: 0.0069
+2026-03-16 02:38:31,440 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:38:35,977 - INFO - Epoch 4 | Batch 9500/15682 | Loss: 0.0069 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:38:45,627 - INFO - Epoch 4 | Batch 9600/15682 | Loss: 0.0060 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:38:55,266 - INFO - Epoch 4 | Batch 9700/15682 | Loss: 0.0069 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:39:04,914 - INFO - Epoch 4 | Batch 9800/15682 | Loss: 0.0069 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:39:14,557 - INFO - Epoch 4 | Batch 9900/15682 | Loss: 0.0070 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:39:46,603 - INFO - Validation Loss: 0.0070
+2026-03-16 02:39:51,133 - INFO - Epoch 4 | Batch 10000/15682 | Loss: 0.0057 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:40:00,767 - INFO - Epoch 4 | Batch 10100/15682 | Loss: 0.0061 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:40:10,406 - INFO - Epoch 4 | Batch 10200/15682 | Loss: 0.0073 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:40:20,039 - INFO - Epoch 4 | Batch 10300/15682 | Loss: 0.0070 | LR: 2.94e-04 | Time: 0.096s
+2026-03-16 02:40:29,683 - INFO - Epoch 4 | Batch 10400/15682 | Loss: 0.0079 | LR: 2.93e-04 | Time: 0.096s
+2026-03-16 02:41:01,771 - INFO - Validation Loss: 0.0069
+2026-03-16 02:41:06,305 - INFO - Epoch 4 | Batch 10500/15682 | Loss: 0.0068 | LR: 2.93e-04 | Time: 0.096s
+2026-03-16 02:41:15,946 - INFO - Epoch 4 | Batch 10600/15682 | Loss: 0.0065 | LR: 2.93e-04 | Time: 0.096s
+2026-03-16 02:41:25,579 - INFO - Epoch 4 | Batch 10700/15682 | Loss: 0.0065 | LR: 2.93e-04 | Time: 0.096s
+2026-03-16 02:41:35,218 - INFO - Epoch 4 | Batch 10800/15682 | Loss: 0.0081 | LR: 2.93e-04 | Time: 0.096s
+2026-03-16 02:41:44,852 - INFO - Epoch 4 | Batch 10900/15682 | Loss: 0.0073 | LR: 2.93e-04 | Time: 0.096s
+2026-03-16 02:42:16,900 - INFO - Validation Loss: 0.0069
+2026-03-16 02:42:21,430 - INFO - Epoch 4 | Batch 11000/15682 | Loss: 0.0061 | LR: 2.93e-04 | Time: 0.096s
+2026-03-16 02:42:31,073 - INFO - Epoch 4 | Batch 11100/15682 | Loss: 0.0069 | LR: 2.92e-04 | Time: 0.096s
+2026-03-16 02:42:40,712 - INFO - Epoch 4 | Batch 11200/15682 | Loss: 0.0072 | LR: 2.92e-04 | Time: 0.096s
+2026-03-16 02:42:50,351 - INFO - Epoch 4 | Batch 11300/15682 | Loss: 0.0074 | LR: 2.92e-04 | Time: 0.096s
+2026-03-16 02:42:59,998 - INFO - Epoch 4 | Batch 11400/15682 | Loss: 0.0061 | LR: 2.92e-04 | Time: 0.096s
+2026-03-16 02:43:32,035 - INFO - Validation Loss: 0.0070
+2026-03-16 02:43:36,567 - INFO - Epoch 4 | Batch 11500/15682 | Loss: 0.0050 | LR: 2.92e-04 | Time: 0.096s
+2026-03-16 02:43:46,208 - INFO - Epoch 4 | Batch 11600/15682 | Loss: 0.0080 | LR: 2.92e-04 | Time: 0.096s
+2026-03-16 02:43:55,855 - INFO - Epoch 4 | Batch 11700/15682 | Loss: 0.0067 | LR: 2.92e-04 | Time: 0.096s
+2026-03-16 02:44:05,485 - INFO - Epoch 4 | Batch 11800/15682 | Loss: 0.0074 | LR: 2.92e-04 | Time: 0.096s
+2026-03-16 02:44:15,122 - INFO - Epoch 4 | Batch 11900/15682 | Loss: 0.0061 | LR: 2.91e-04 | Time: 0.096s
+2026-03-16 02:44:47,177 - INFO - Validation Loss: 0.0068
+2026-03-16 02:44:48,096 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:44:52,639 - INFO - Epoch 4 | Batch 12000/15682 | Loss: 0.0081 | LR: 2.91e-04 | Time: 0.096s
+2026-03-16 02:45:02,290 - INFO - Epoch 4 | Batch 12100/15682 | Loss: 0.0077 | LR: 2.91e-04 | Time: 0.096s
+2026-03-16 02:45:11,931 - INFO - Epoch 4 | Batch 12200/15682 | Loss: 0.0080 | LR: 2.91e-04 | Time: 0.096s
+2026-03-16 02:45:21,567 - INFO - Epoch 4 | Batch 12300/15682 | Loss: 0.0059 | LR: 2.91e-04 | Time: 0.096s
+2026-03-16 02:45:31,208 - INFO - Epoch 4 | Batch 12400/15682 | Loss: 0.0080 | LR: 2.91e-04 | Time: 0.096s
+2026-03-16 02:46:03,264 - INFO - Validation Loss: 0.0068
+2026-03-16 02:46:04,161 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 02:46:08,690 - INFO - Epoch 4 | Batch 12500/15682 | Loss: 0.0066 | LR: 2.91e-04 | Time: 0.096s
+2026-03-16 02:46:18,323 - INFO - Epoch 4 | Batch 12600/15682 | Loss: 0.0079 | LR: 2.90e-04 | Time: 0.096s
+2026-03-16 02:46:27,968 - INFO - Epoch 4 | Batch 12700/15682 | Loss: 0.0068 | LR: 2.90e-04 | Time: 0.096s
+2026-03-16 02:46:37,619 - INFO - Epoch 4 | Batch 12800/15682 | Loss: 0.0053 | LR: 2.90e-04 | Time: 0.096s
+2026-03-16 02:46:47,263 - INFO - Epoch 4 | Batch 12900/15682 | Loss: 0.0066 | LR: 2.90e-04 | Time: 0.096s
+2026-03-16 02:47:19,306 - INFO - Validation Loss: 0.0068
+2026-03-16 02:47:23,838 - INFO - Epoch 4 | Batch 13000/15682 | Loss: 0.0075 | LR: 2.90e-04 | Time: 0.096s
+2026-03-16 02:47:33,468 - INFO - Epoch 4 | Batch 13100/15682 | Loss: 0.0068 | LR: 2.90e-04 | Time: 0.096s
+2026-03-16 02:47:43,104 - INFO - Epoch 4 | Batch 13200/15682 | Loss: 0.0058 | LR: 2.89e-04 | Time: 0.096s
+2026-03-16 02:47:52,734 - INFO - Epoch 4 | Batch 13300/15682 | Loss: 0.0069 | LR: 2.89e-04 | Time: 0.096s
+2026-03-16 02:48:02,361 - INFO - Epoch 4 | Batch 13400/15682 | Loss: 0.0072 | LR: 2.89e-04 | Time: 0.096s
+2026-03-16 02:48:34,385 - INFO - Validation Loss: 0.0069
+2026-03-16 02:48:38,917 - INFO - Epoch 4 | Batch 13500/15682 | Loss: 0.0072 | LR: 2.89e-04 | Time: 0.096s
+2026-03-16 02:48:48,547 - INFO - Epoch 4 | Batch 13600/15682 | Loss: 0.0060 | LR: 2.89e-04 | Time: 0.095s
+2026-03-16 02:48:58,178 - INFO - Epoch 4 | Batch 13700/15682 | Loss: 0.0073 | LR: 2.89e-04 | Time: 0.096s
+2026-03-16 02:49:07,813 - INFO - Epoch 4 | Batch 13800/15682 | Loss: 0.0080 | LR: 2.88e-04 | Time: 0.096s
+2026-03-16 02:49:17,444 - INFO - Epoch 4 | Batch 13900/15682 | Loss: 0.0060 | LR: 2.88e-04 | Time: 0.096s
+2026-03-16 02:49:49,503 - INFO - Validation Loss: 0.0069
+2026-03-16 02:49:54,034 - INFO - Epoch 4 | Batch 14000/15682 | Loss: 0.0061 | LR: 2.88e-04 | Time: 0.096s
+2026-03-16 02:50:03,678 - INFO - Epoch 4 | Batch 14100/15682 | Loss: 0.0078 | LR: 2.88e-04 | Time: 0.096s
+2026-03-16 02:50:13,315 - INFO - Epoch 4 | Batch 14200/15682 | Loss: 0.0057 | LR: 2.88e-04 | Time: 0.096s
+2026-03-16 02:50:22,957 - INFO - Epoch 4 | Batch 14300/15682 | Loss: 0.0066 | LR: 2.88e-04 | Time: 0.096s
+2026-03-16 02:50:32,600 - INFO - Epoch 4 | Batch 14400/15682 | Loss: 0.0074 | LR: 2.87e-04 | Time: 0.096s
+2026-03-16 02:51:04,673 - INFO - Validation Loss: 0.0068
+2026-03-16 02:51:09,206 - INFO - Epoch 4 | Batch 14500/15682 | Loss: 0.0073 | LR: 2.87e-04 | Time: 0.096s
+2026-03-16 02:51:18,850 - INFO - Epoch 4 | Batch 14600/15682 | Loss: 0.0072 | LR: 2.87e-04 | Time: 0.096s
+2026-03-16 02:51:28,488 - INFO - Epoch 4 | Batch 14700/15682 | Loss: 0.0079 | LR: 2.87e-04 | Time: 0.096s
+2026-03-16 02:51:38,131 - INFO - Epoch 4 | Batch 14800/15682 | Loss: 0.0060 | LR: 2.87e-04 | Time: 0.096s
+2026-03-16 02:51:47,773 - INFO - Epoch 4 | Batch 14900/15682 | Loss: 0.0067 | LR: 2.87e-04 | Time: 0.096s
+2026-03-16 02:52:19,828 - INFO - Validation Loss: 0.0068
+2026-03-16 02:52:24,364 - INFO - Epoch 4 | Batch 15000/15682 | Loss: 0.0070 | LR: 2.86e-04 | Time: 0.096s
+2026-03-16 02:52:34,012 - INFO - Epoch 4 | Batch 15100/15682 | Loss: 0.0065 | LR: 2.86e-04 | Time: 0.096s
+2026-03-16 02:52:43,676 - INFO - Epoch 4 | Batch 15200/15682 | Loss: 0.0070 | LR: 2.86e-04 | Time: 0.096s
+2026-03-16 02:52:53,335 - INFO - Epoch 4 | Batch 15300/15682 | Loss: 0.0073 | LR: 2.86e-04 | Time: 0.096s
+2026-03-16 02:53:02,984 - INFO - Epoch 4 | Batch 15400/15682 | Loss: 0.0080 | LR: 2.86e-04 | Time: 0.096s
+2026-03-16 02:53:35,039 - INFO - Validation Loss: 0.0068
+2026-03-16 02:53:39,572 - INFO - Epoch 4 | Batch 15500/15682 | Loss: 0.0057 | LR: 2.85e-04 | Time: 0.096s
+2026-03-16 02:53:49,213 - INFO - Epoch 4 | Batch 15600/15682 | Loss: 0.0056 | LR: 2.85e-04 | Time: 0.096s
+2026-03-16 02:54:24,003 - INFO - Epoch 4 completed | Train Loss: 0.0068 | Val Loss: 0.0068 | Time: 2385.21s
+2026-03-16 02:54:24,144 - INFO - Epoch 5 | Batch 0/15682 | Loss: 0.0057 | LR: 2.85e-04 | Time: 0.096s
+2026-03-16 02:54:33,798 - INFO - Epoch 5 | Batch 100/15682 | Loss: 0.0084 | LR: 2.85e-04 | Time: 0.096s
+2026-03-16 02:54:43,460 - INFO - Epoch 5 | Batch 200/15682 | Loss: 0.0060 | LR: 2.85e-04 | Time: 0.096s
+2026-03-16 02:55:17,277 - INFO - Validation Loss: 0.0070
+2026-03-16 02:55:20,077 - INFO - Epoch 5 | Batch 300/15682 | Loss: 0.0072 | LR: 2.85e-04 | Time: 0.096s
+2026-03-16 02:55:29,724 - INFO - Epoch 5 | Batch 400/15682 | Loss: 0.0068 | LR: 2.84e-04 | Time: 0.096s
+2026-03-16 02:55:39,372 - INFO - Epoch 5 | Batch 500/15682 | Loss: 0.0071 | LR: 2.84e-04 | Time: 0.096s
+2026-03-16 02:55:49,015 - INFO - Epoch 5 | Batch 600/15682 | Loss: 0.0067 | LR: 2.84e-04 | Time: 0.096s
+2026-03-16 02:55:58,662 - INFO - Epoch 5 | Batch 700/15682 | Loss: 0.0060 | LR: 2.84e-04 | Time: 0.096s
+2026-03-16 02:56:32,478 - INFO - Validation Loss: 0.0068
+2026-03-16 02:56:35,277 - INFO - Epoch 5 | Batch 800/15682 | Loss: 0.0068 | LR: 2.84e-04 | Time: 0.096s
+2026-03-16 02:56:44,926 - INFO - Epoch 5 | Batch 900/15682 | Loss: 0.0076 | LR: 2.83e-04 | Time: 0.096s
+2026-03-16 02:56:54,570 - INFO - Epoch 5 | Batch 1000/15682 | Loss: 0.0069 | LR: 2.83e-04 | Time: 0.096s
+2026-03-16 02:57:04,218 - INFO - Epoch 5 | Batch 1100/15682 | Loss: 0.0076 | LR: 2.83e-04 | Time: 0.096s
+2026-03-16 02:57:13,861 - INFO - Epoch 5 | Batch 1200/15682 | Loss: 0.0057 | LR: 2.83e-04 | Time: 0.096s
+2026-03-16 02:57:47,675 - INFO - Validation Loss: 0.0068
+2026-03-16 02:57:50,473 - INFO - Epoch 5 | Batch 1300/15682 | Loss: 0.0074 | LR: 2.83e-04 | Time: 0.096s
+2026-03-16 02:58:00,108 - INFO - Epoch 5 | Batch 1400/15682 | Loss: 0.0063 | LR: 2.82e-04 | Time: 0.096s
+2026-03-16 02:58:09,748 - INFO - Epoch 5 | Batch 1500/15682 | Loss: 0.0061 | LR: 2.82e-04 | Time: 0.096s
+2026-03-16 02:58:19,393 - INFO - Epoch 5 | Batch 1600/15682 | Loss: 0.0061 | LR: 2.82e-04 | Time: 0.096s
+2026-03-16 02:58:29,034 - INFO - Epoch 5 | Batch 1700/15682 | Loss: 0.0054 | LR: 2.82e-04 | Time: 0.096s
+2026-03-16 02:59:02,852 - INFO - Validation Loss: 0.0068
+2026-03-16 02:59:05,652 - INFO - Epoch 5 | Batch 1800/15682 | Loss: 0.0059 | LR: 2.82e-04 | Time: 0.096s
+2026-03-16 02:59:15,297 - INFO - Epoch 5 | Batch 1900/15682 | Loss: 0.0069 | LR: 2.81e-04 | Time: 0.096s
+2026-03-16 02:59:24,938 - INFO - Epoch 5 | Batch 2000/15682 | Loss: 0.0066 | LR: 2.81e-04 | Time: 0.096s
+2026-03-16 02:59:34,581 - INFO - Epoch 5 | Batch 2100/15682 | Loss: 0.0062 | LR: 2.81e-04 | Time: 0.096s
+2026-03-16 02:59:44,219 - INFO - Epoch 5 | Batch 2200/15682 | Loss: 0.0064 | LR: 2.81e-04 | Time: 0.096s
+2026-03-16 03:00:18,032 - INFO - Validation Loss: 0.0068
+2026-03-16 03:00:20,834 - INFO - Epoch 5 | Batch 2300/15682 | Loss: 0.0064 | LR: 2.81e-04 | Time: 0.096s
+2026-03-16 03:00:30,484 - INFO - Epoch 5 | Batch 2400/15682 | Loss: 0.0068 | LR: 2.80e-04 | Time: 0.096s
+2026-03-16 03:00:40,123 - INFO - Epoch 5 | Batch 2500/15682 | Loss: 0.0056 | LR: 2.80e-04 | Time: 0.096s
+2026-03-16 03:00:49,764 - INFO - Epoch 5 | Batch 2600/15682 | Loss: 0.0070 | LR: 2.80e-04 | Time: 0.096s
+2026-03-16 03:00:59,404 - INFO - Epoch 5 | Batch 2700/15682 | Loss: 0.0071 | LR: 2.80e-04 | Time: 0.096s
+2026-03-16 03:01:33,217 - INFO - Validation Loss: 0.0068
+2026-03-16 03:01:36,019 - INFO - Epoch 5 | Batch 2800/15682 | Loss: 0.0066 | LR: 2.79e-04 | Time: 0.096s
+2026-03-16 03:01:45,661 - INFO - Epoch 5 | Batch 2900/15682 | Loss: 0.0070 | LR: 2.79e-04 | Time: 0.096s
+2026-03-16 03:01:55,300 - INFO - Epoch 5 | Batch 3000/15682 | Loss: 0.0052 | LR: 2.79e-04 | Time: 0.096s
+2026-03-16 03:02:04,940 - INFO - Epoch 5 | Batch 3100/15682 | Loss: 0.0061 | LR: 2.79e-04 | Time: 0.096s
+2026-03-16 03:02:14,578 - INFO - Epoch 5 | Batch 3200/15682 | Loss: 0.0053 | LR: 2.79e-04 | Time: 0.096s
+2026-03-16 03:02:48,366 - INFO - Validation Loss: 0.0067
+2026-03-16 03:02:49,277 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 03:02:52,084 - INFO - Epoch 5 | Batch 3300/15682 | Loss: 0.0063 | LR: 2.78e-04 | Time: 0.096s
+2026-03-16 03:03:01,741 - INFO - Epoch 5 | Batch 3400/15682 | Loss: 0.0073 | LR: 2.78e-04 | Time: 0.096s
+2026-03-16 03:03:11,391 - INFO - Epoch 5 | Batch 3500/15682 | Loss: 0.0070 | LR: 2.78e-04 | Time: 0.096s
+2026-03-16 03:03:21,033 - INFO - Epoch 5 | Batch 3600/15682 | Loss: 0.0066 | LR: 2.78e-04 | Time: 0.096s
+2026-03-16 03:03:30,680 - INFO - Epoch 5 | Batch 3700/15682 | Loss: 0.0074 | LR: 2.78e-04 | Time: 0.096s
+2026-03-16 03:04:04,478 - INFO - Validation Loss: 0.0067
+2026-03-16 03:04:05,376 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 03:04:08,180 - INFO - Epoch 5 | Batch 3800/15682 | Loss: 0.0073 | LR: 2.77e-04 | Time: 0.096s
+2026-03-16 03:04:17,824 - INFO - Epoch 5 | Batch 3900/15682 | Loss: 0.0071 | LR: 2.77e-04 | Time: 0.099s
+2026-03-16 03:04:27,472 - INFO - Epoch 5 | Batch 4000/15682 | Loss: 0.0067 | LR: 2.77e-04 | Time: 0.096s
+2026-03-16 03:04:37,120 - INFO - Epoch 5 | Batch 4100/15682 | Loss: 0.0057 | LR: 2.77e-04 | Time: 0.096s
+2026-03-16 03:04:46,766 - INFO - Epoch 5 | Batch 4200/15682 | Loss: 0.0066 | LR: 2.76e-04 | Time: 0.096s
+2026-03-16 03:05:20,559 - INFO - Validation Loss: 0.0067
+2026-03-16 03:05:21,429 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 03:05:24,235 - INFO - Epoch 5 | Batch 4300/15682 | Loss: 0.0059 | LR: 2.76e-04 | Time: 0.096s
+2026-03-16 03:05:33,880 - INFO - Epoch 5 | Batch 4400/15682 | Loss: 0.0066 | LR: 2.76e-04 | Time: 0.096s
+2026-03-16 03:05:43,528 - INFO - Epoch 5 | Batch 4500/15682 | Loss: 0.0067 | LR: 2.76e-04 | Time: 0.096s
+2026-03-16 03:05:53,174 - INFO - Epoch 5 | Batch 4600/15682 | Loss: 0.0058 | LR: 2.75e-04 | Time: 0.096s
+2026-03-16 03:06:02,824 - INFO - Epoch 5 | Batch 4700/15682 | Loss: 0.0070 | LR: 2.75e-04 | Time: 0.096s
+2026-03-16 03:06:36,681 - INFO - Validation Loss: 0.0068
+2026-03-16 03:06:39,482 - INFO - Epoch 5 | Batch 4800/15682 | Loss: 0.0061 | LR: 2.75e-04 | Time: 0.096s
+2026-03-16 03:06:49,134 - INFO - Epoch 5 | Batch 4900/15682 | Loss: 0.0068 | LR: 2.75e-04 | Time: 0.096s
+2026-03-16 03:06:58,777 - INFO - Epoch 5 | Batch 5000/15682 | Loss: 0.0063 | LR: 2.74e-04 | Time: 0.096s
+2026-03-16 03:07:08,417 - INFO - Epoch 5 | Batch 5100/15682 | Loss: 0.0067 | LR: 2.74e-04 | Time: 0.096s
+2026-03-16 03:07:18,068 - INFO - Epoch 5 | Batch 5200/15682 | Loss: 0.0064 | LR: 2.74e-04 | Time: 0.096s
+2026-03-16 03:07:51,886 - INFO - Validation Loss: 0.0067
+2026-03-16 03:07:52,775 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 03:07:55,581 - INFO - Epoch 5 | Batch 5300/15682 | Loss: 0.0070 | LR: 2.74e-04 | Time: 0.096s
+2026-03-16 03:08:05,227 - INFO - Epoch 5 | Batch 5400/15682 | Loss: 0.0054 | LR: 2.74e-04 | Time: 0.096s
+2026-03-16 03:08:14,877 - INFO - Epoch 5 | Batch 5500/15682 | Loss: 0.0068 | LR: 2.73e-04 | Time: 0.096s
+2026-03-16 03:08:24,525 - INFO - Epoch 5 | Batch 5600/15682 | Loss: 0.0066 | LR: 2.73e-04 | Time: 0.096s
+2026-03-16 03:08:34,183 - INFO - Epoch 5 | Batch 5700/15682 | Loss: 0.0068 | LR: 2.73e-04 | Time: 0.096s
+2026-03-16 03:09:08,022 - INFO - Validation Loss: 0.0067
+2026-03-16 03:09:10,824 - INFO - Epoch 5 | Batch 5800/15682 | Loss: 0.0068 | LR: 2.73e-04 | Time: 0.096s
+2026-03-16 03:09:20,468 - INFO - Epoch 5 | Batch 5900/15682 | Loss: 0.0065 | LR: 2.72e-04 | Time: 0.096s
+2026-03-16 03:09:30,112 - INFO - Epoch 5 | Batch 6000/15682 | Loss: 0.0069 | LR: 2.72e-04 | Time: 0.096s
+2026-03-16 03:09:39,757 - INFO - Epoch 5 | Batch 6100/15682 | Loss: 0.0072 | LR: 2.72e-04 | Time: 0.096s
+2026-03-16 03:09:49,399 - INFO - Epoch 5 | Batch 6200/15682 | Loss: 0.0053 | LR: 2.72e-04 | Time: 0.096s
+2026-03-16 03:10:23,214 - INFO - Validation Loss: 0.0067
+2026-03-16 03:10:26,015 - INFO - Epoch 5 | Batch 6300/15682 | Loss: 0.0069 | LR: 2.71e-04 | Time: 0.096s
+2026-03-16 03:10:35,656 - INFO - Epoch 5 | Batch 6400/15682 | Loss: 0.0064 | LR: 2.71e-04 | Time: 0.096s
+2026-03-16 03:10:45,312 - INFO - Epoch 5 | Batch 6500/15682 | Loss: 0.0078 | LR: 2.71e-04 | Time: 0.096s
+2026-03-16 03:10:54,960 - INFO - Epoch 5 | Batch 6600/15682 | Loss: 0.0065 | LR: 2.71e-04 | Time: 0.096s
+2026-03-16 03:11:04,608 - INFO - Epoch 5 | Batch 6700/15682 | Loss: 0.0050 | LR: 2.70e-04 | Time: 0.096s
+2026-03-16 03:11:38,412 - INFO - Validation Loss: 0.0067
+2026-03-16 03:11:39,309 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 03:11:42,114 - INFO - Epoch 5 | Batch 6800/15682 | Loss: 0.0058 | LR: 2.70e-04 | Time: 0.096s
+2026-03-16 03:11:51,754 - INFO - Epoch 5 | Batch 6900/15682 | Loss: 0.0060 | LR: 2.70e-04 | Time: 0.096s
+2026-03-16 03:12:01,389 - INFO - Epoch 5 | Batch 7000/15682 | Loss: 0.0073 | LR: 2.69e-04 | Time: 0.096s
+2026-03-16 03:12:11,037 - INFO - Epoch 5 | Batch 7100/15682 | Loss: 0.0057 | LR: 2.69e-04 | Time: 0.096s
+2026-03-16 03:12:20,678 - INFO - Epoch 5 | Batch 7200/15682 | Loss: 0.0067 | LR: 2.69e-04 | Time: 0.096s
+2026-03-16 03:12:54,477 - INFO - Validation Loss: 0.0067
+2026-03-16 03:12:57,273 - INFO - Epoch 5 | Batch 7300/15682 | Loss: 0.0055 | LR: 2.69e-04 | Time: 0.096s
+2026-03-16 03:13:06,913 - INFO - Epoch 5 | Batch 7400/15682 | Loss: 0.0061 | LR: 2.68e-04 | Time: 0.096s
+2026-03-16 03:13:16,551 - INFO - Epoch 5 | Batch 7500/15682 | Loss: 0.0064 | LR: 2.68e-04 | Time: 0.096s
+2026-03-16 03:13:26,197 - INFO - Epoch 5 | Batch 7600/15682 | Loss: 0.0068 | LR: 2.68e-04 | Time: 0.096s
+2026-03-16 03:13:35,833 - INFO - Epoch 5 | Batch 7700/15682 | Loss: 0.0073 | LR: 2.68e-04 | Time: 0.096s
+2026-03-16 03:14:09,620 - INFO - Validation Loss: 0.0066
+2026-03-16 03:14:10,523 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 03:14:13,326 - INFO - Epoch 5 | Batch 7800/15682 | Loss: 0.0053 | LR: 2.67e-04 | Time: 0.096s
+2026-03-16 03:14:22,972 - INFO - Epoch 5 | Batch 7900/15682 | Loss: 0.0059 | LR: 2.67e-04 | Time: 0.096s
+2026-03-16 03:14:32,617 - INFO - Epoch 5 | Batch 8000/15682 | Loss: 0.0053 | LR: 2.67e-04 | Time: 0.096s
+2026-03-16 03:14:42,266 - INFO - Epoch 5 | Batch 8100/15682 | Loss: 0.0059 | LR: 2.67e-04 | Time: 0.096s
+2026-03-16 03:14:51,899 - INFO - Epoch 5 | Batch 8200/15682 | Loss: 0.0065 | LR: 2.66e-04 | Time: 0.096s
+2026-03-16 03:15:25,688 - INFO - Validation Loss: 0.0066
+2026-03-16 03:15:26,566 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 03:15:29,369 - INFO - Epoch 5 | Batch 8300/15682 | Loss: 0.0063 | LR: 2.66e-04 | Time: 0.096s
+2026-03-16 03:15:39,018 - INFO - Epoch 5 | Batch 8400/15682 | Loss: 0.0050 | LR: 2.66e-04 | Time: 0.096s
+2026-03-16 03:15:48,656 - INFO - Epoch 5 | Batch 8500/15682 | Loss: 0.0053 | LR: 2.65e-04 | Time: 0.096s
+2026-03-16 03:15:58,297 - INFO - Epoch 5 | Batch 8600/15682 | Loss: 0.0058 | LR: 2.65e-04 | Time: 0.096s
+2026-03-16 03:16:07,944 - INFO - Epoch 5 | Batch 8700/15682 | Loss: 0.0063 | LR: 2.65e-04 | Time: 0.096s
+2026-03-16 03:16:41,773 - INFO - Validation Loss: 0.0066
+2026-03-16 03:16:42,696 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 03:16:45,501 - INFO - Epoch 5 | Batch 8800/15682 | Loss: 0.0068 | LR: 2.65e-04 | Time: 0.096s
+2026-03-16 03:16:55,150 - INFO - Epoch 5 | Batch 8900/15682 | Loss: 0.0065 | LR: 2.64e-04 | Time: 0.096s
+2026-03-16 03:17:04,795 - INFO - Epoch 5 | Batch 9000/15682 | Loss: 0.0066 | LR: 2.64e-04 | Time: 0.096s
+2026-03-16 03:17:14,448 - INFO - Epoch 5 | Batch 9100/15682 | Loss: 0.0058 | LR: 2.64e-04 | Time: 0.096s
+2026-03-16 03:17:24,099 - INFO - Epoch 5 | Batch 9200/15682 | Loss: 0.0077 | LR: 2.64e-04 | Time: 0.096s
+2026-03-16 03:17:57,913 - INFO - Validation Loss: 0.0066
+2026-03-16 03:18:00,715 - INFO - Epoch 5 | Batch 9300/15682 | Loss: 0.0068 | LR: 2.63e-04 | Time: 0.096s
+2026-03-16 03:18:10,364 - INFO - Epoch 5 | Batch 9400/15682 | Loss: 0.0065 | LR: 2.63e-04 | Time: 0.096s
+2026-03-16 03:18:20,018 - INFO - Epoch 5 | Batch 9500/15682 | Loss: 0.0059 | LR: 2.63e-04 | Time: 0.096s
+2026-03-16 03:18:29,661 - INFO - Epoch 5 | Batch 9600/15682 | Loss: 0.0070 | LR: 2.62e-04 | Time: 0.096s
+2026-03-16 03:18:39,315 - INFO - Epoch 5 | Batch 9700/15682 | Loss: 0.0072 | LR: 2.62e-04 | Time: 0.096s
+2026-03-16 03:19:13,130 - INFO - Validation Loss: 0.0067
+2026-03-16 03:19:15,928 - INFO - Epoch 5 | Batch 9800/15682 | Loss: 0.0076 | LR: 2.62e-04 | Time: 0.096s
+2026-03-16 03:19:25,564 - INFO - Epoch 5 | Batch 9900/15682 | Loss: 0.0060 | LR: 2.62e-04 | Time: 0.096s
+2026-03-16 03:19:35,206 - INFO - Epoch 5 | Batch 10000/15682 | Loss: 0.0055 | LR: 2.61e-04 | Time: 0.096s
+2026-03-16 03:19:44,846 - INFO - Epoch 5 | Batch 10100/15682 | Loss: 0.0063 | LR: 2.61e-04 | Time: 0.096s
+2026-03-16 03:19:54,487 - INFO - Epoch 5 | Batch 10200/15682 | Loss: 0.0072 | LR: 2.61e-04 | Time: 0.096s
+2026-03-16 03:20:28,292 - INFO - Validation Loss: 0.0066
+2026-03-16 03:20:31,092 - INFO - Epoch 5 | Batch 10300/15682 | Loss: 0.0050 | LR: 2.60e-04 | Time: 0.096s
+2026-03-16 03:20:40,737 - INFO - Epoch 5 | Batch 10400/15682 | Loss: 0.0068 | LR: 2.60e-04 | Time: 0.096s
+2026-03-16 03:20:50,390 - INFO - Epoch 5 | Batch 10500/15682 | Loss: 0.0074 | LR: 2.60e-04 | Time: 0.096s
+2026-03-16 03:21:00,032 - INFO - Epoch 5 | Batch 10600/15682 | Loss: 0.0060 | LR: 2.60e-04 | Time: 0.096s
+2026-03-16 03:21:09,676 - INFO - Epoch 5 | Batch 10700/15682 | Loss: 0.0050 | LR: 2.59e-04 | Time: 0.096s
+2026-03-16 03:21:43,481 - INFO - Validation Loss: 0.0066
+2026-03-16 03:21:46,280 - INFO - Epoch 5 | Batch 10800/15682 | Loss: 0.0057 | LR: 2.59e-04 | Time: 0.096s
+2026-03-16 03:21:55,932 - INFO - Epoch 5 | Batch 10900/15682 | Loss: 0.0070 | LR: 2.59e-04 | Time: 0.096s
+2026-03-16 03:22:05,583 - INFO - Epoch 5 | Batch 11000/15682 | Loss: 0.0053 | LR: 2.58e-04 | Time: 0.096s
+2026-03-16 03:22:15,231 - INFO - Epoch 5 | Batch 11100/15682 | Loss: 0.0077 | LR: 2.58e-04 | Time: 0.096s
+2026-03-16 03:22:24,881 - INFO - Epoch 5 | Batch 11200/15682 | Loss: 0.0073 | LR: 2.58e-04 | Time: 0.096s
+2026-03-16 03:22:58,703 - INFO - Validation Loss: 0.0065
+2026-03-16 03:22:59,598 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 03:23:02,399 - INFO - Epoch 5 | Batch 11300/15682 | Loss: 0.0052 | LR: 2.57e-04 | Time: 0.096s
+2026-03-16 03:23:12,042 - INFO - Epoch 5 | Batch 11400/15682 | Loss: 0.0070 | LR: 2.57e-04 | Time: 0.096s
+2026-03-16 03:23:21,684 - INFO - Epoch 5 | Batch 11500/15682 | Loss: 0.0055 | LR: 2.57e-04 | Time: 0.096s
+2026-03-16 03:23:31,330 - INFO - Epoch 5 | Batch 11600/15682 | Loss: 0.0063 | LR: 2.57e-04 | Time: 0.096s
+2026-03-16 03:23:40,974 - INFO - Epoch 5 | Batch 11700/15682 | Loss: 0.0066 | LR: 2.56e-04 | Time: 0.096s
+2026-03-16 03:24:14,779 - INFO - Validation Loss: 0.0066
+2026-03-16 03:24:17,579 - INFO - Epoch 5 | Batch 11800/15682 | Loss: 0.0048 | LR: 2.56e-04 | Time: 0.096s
+2026-03-16 03:24:27,233 - INFO - Epoch 5 | Batch 11900/15682 | Loss: 0.0052 | LR: 2.56e-04 | Time: 0.096s
+2026-03-16 03:24:36,888 - INFO - Epoch 5 | Batch 12000/15682 | Loss: 0.0076 | LR: 2.55e-04 | Time: 0.096s
+2026-03-16 03:24:46,544 - INFO - Epoch 5 | Batch 12100/15682 | Loss: 0.0069 | LR: 2.55e-04 | Time: 0.096s
+2026-03-16 03:24:56,184 - INFO - Epoch 5 | Batch 12200/15682 | Loss: 0.0061 | LR: 2.55e-04 | Time: 0.096s
+2026-03-16 03:25:29,986 - INFO - Validation Loss: 0.0067
+2026-03-16 03:25:32,786 - INFO - Epoch 5 | Batch 12300/15682 | Loss: 0.0061 | LR: 2.54e-04 | Time: 0.096s
+2026-03-16 03:25:42,436 - INFO - Epoch 5 | Batch 12400/15682 | Loss: 0.0068 | LR: 2.54e-04 | Time: 0.096s
+2026-03-16 03:25:52,077 - INFO - Epoch 5 | Batch 12500/15682 | Loss: 0.0061 | LR: 2.54e-04 | Time: 0.096s
+2026-03-16 03:26:01,723 - INFO - Epoch 5 | Batch 12600/15682 | Loss: 0.0062 | LR: 2.53e-04 | Time: 0.096s
+2026-03-16 03:26:11,368 - INFO - Epoch 5 | Batch 12700/15682 | Loss: 0.0061 | LR: 2.53e-04 | Time: 0.096s
+2026-03-16 03:26:45,176 - INFO - Validation Loss: 0.0065
+2026-03-16 03:26:46,075 - INFO - Checkpoint saved: best_model.pth
+2026-03-16 03:26:48,878 - INFO - Epoch 5 | Batch 12800/15682 | Loss: 0.0048 | LR: 2.53e-04 | Time: 0.096s
+2026-03-16 03:26:58,518 - INFO - Epoch 5 | Batch 12900/15682 | Loss: 0.0055 | LR: 2.53e-04 | Time: 0.096s
+2026-03-16 03:27:08,161 - INFO - Epoch 5 | Batch 13000/15682 | Loss: 0.0055 | LR: 2.52e-04 | Time: 0.096s
+2026-03-16 03:27:17,806 - INFO - Epoch 5 | Batch 13100/15682 | Loss: 0.0065 | LR: 2.52e-04 | Time: 0.096s
+2026-03-16 03:27:27,446 - INFO - Epoch 5 | Batch 13200/15682 | Loss: 0.0056 | LR: 2.52e-04 | Time: 0.096s
+2026-03-16 03:28:01,256 - INFO - Validation Loss: 0.0066
+2026-03-16 03:28:04,056 - INFO - Epoch 5 | Batch 13300/15682 | Loss: 0.0073 | LR: 2.51e-04 | Time: 0.096s
+2026-03-16 03:28:13,703 - INFO - Epoch 5 | Batch 13400/15682 | Loss: 0.0053 | LR: 2.51e-04 | Time: 0.096s
+2026-03-16 03:28:23,353 - INFO - Epoch 5 | Batch 13500/15682 | Loss: 0.0077 | LR: 2.51e-04 | Time: 0.096s
+2026-03-16 03:28:33,001 - INFO - Epoch 5 | Batch 13600/15682 | Loss: 0.0069 | LR: 2.50e-04 | Time: 0.096s
+2026-03-16 03:28:42,646 - INFO - Epoch 5 | Batch 13700/15682 | Loss: 0.0063 | LR: 2.50e-04 | Time: 0.096s
+2026-03-16 03:29:16,447 - INFO - Validation Loss: 0.0066
+2026-03-16 03:29:19,245 - INFO - Epoch 5 | Batch 13800/15682 | Loss: 0.0064 | LR: 2.50e-04 | Time: 0.096s
+2026-03-16 03:29:28,884 - INFO - Epoch 5 | Batch 13900/15682 | Loss: 0.0067 | LR: 2.49e-04 | Time: 0.096s
+2026-03-16 03:29:38,528 - INFO - Epoch 5 | Batch 14000/15682 | Loss: 0.0069 | LR: 2.49e-04 | Time: 0.096s
+2026-03-16 03:29:48,179 - INFO - Epoch 5 | Batch 14100/15682 | Loss: 0.0078 | LR: 2.49e-04 | Time: 0.096s
+2026-03-16 03:29:57,822 - INFO - Epoch 5 | Batch 14200/15682 | Loss: 0.0072 | LR: 2.48e-04 | Time: 0.096s
+2026-03-16 03:30:31,612 - INFO - Validation Loss: 0.0067
+2026-03-16 03:30:34,412 - INFO - Epoch 5 | Batch 14300/15682 | Loss: 0.0057 | LR: 2.48e-04 | Time: 0.096s
+2026-03-16 03:30:44,059 - INFO - Epoch 5 | Batch 14400/15682 | Loss: 0.0063 | LR: 2.48e-04 | Time: 0.096s
+2026-03-16 03:30:53,699 - INFO - Epoch 5 | Batch 14500/15682 | Loss: 0.0051 | LR: 2.47e-04 | Time: 0.096s
+2026-03-16 03:31:03,342 - INFO - Epoch 5 | Batch 14600/15682 | Loss: 0.0060 | LR: 2.47e-04 | Time: 0.096s
+2026-03-16 03:31:12,978 - INFO - Epoch 5 | Batch 14700/15682 | Loss: 0.0065 | LR: 2.47e-04 | Time: 0.096s
+2026-03-16 03:31:46,750 - INFO - Validation Loss: 0.0065
+2026-03-16 03:31:49,547 - INFO - Epoch 5 | Batch 14800/15682 | Loss: 0.0063 | LR: 2.46e-04 | Time: 0.096s
+2026-03-16 03:31:59,188 - INFO - Epoch 5 | Batch 14900/15682 | Loss: 0.0058 | LR: 2.46e-04 | Time: 0.096s
+2026-03-16 03:32:08,824 - INFO - Epoch 5 | Batch 15000/15682 | Loss: 0.0058 | LR: 2.46e-04 | Time: 0.096s
+2026-03-16 03:32:18,464 - INFO - Epoch 5 | Batch 15100/15682 | Loss: 0.0065 | LR: 2.45e-04 | Time: 0.096s
+2026-03-16 03:32:28,107 - INFO - Epoch 5 | Batch 15200/15682 | Loss: 0.0070 | LR: 2.45e-04 | Time: 0.096s
+2026-03-16 03:33:01,894 - INFO - Validation Loss: 0.0067
+2026-03-16 03:33:04,688 - INFO - Epoch 5 | Batch 15300/15682 | Loss: 0.0057 | LR: 2.45e-04 | Time: 0.096s
+2026-03-16 03:33:14,323 - INFO - Epoch 5 | Batch 15400/15682 | Loss: 0.0073 | LR: 2.44e-04 | Time: 0.096s
+2026-03-16 03:33:23,960 - INFO - Epoch 5 | Batch 15500/15682 | Loss: 0.0065 | LR: 2.44e-04 | Time: 0.096s

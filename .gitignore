@@ -1,0 +1,32 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+.venv/
+venv/
+env/
+
+# 日志文件
+outputs/logs/
+*.log
+!train.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 数据集
+data/*.txt
+data/shakespeare/
+
+# 临时文件
+tmp/
+temp/
+.DS_Store
+
+# 不要忽略模型文件
+# outputs/models/  # 确保这一行被注释掉或不存在
